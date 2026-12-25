@@ -12,8 +12,18 @@ Use the pictures in `reference/characters/`. They replace the ones in `models-pa
 | `turnaround.jpg` | All three views next to each other with height lines |
 | `colours.png` / `colours.json` | The right colours, with the exact place each was read from |
 | `measurements.json` | Positions of eyes, nose, mouth and more, in pixels on `front.png` |
+| `even_light_front.png` `even_light_side.png` `even_light_back.png` | The same pictures with most of the painted light and shadow removed. Use them to see where each colour starts and ends. Take the exact colour from `colours.json` |
+| `fur.png` | Arrows for which way the fur grows, and how long it is on each part |
+
+**Drawing a new character?** Go to [`new-character/`](new-character/README.md).
+**Finishing these five?** The missing drawings are listed in [`still-to-draw.md`](still-to-draw.md).
 
 "left" and "right" always mean the side of the **picture**. The front views are at their original size; only the background was removed. Side and back views were smaller, so they were enlarged about 1.1 to 1.55 times and are a little softer.
+
+How far to trust the two new kinds of files:
+
+- **Even light** was made by a computer from the drawings, not drawn again. The light is about two to four times more even than before, but not perfect: some small shadows remain, mostly on the dog's back and on the side views. For the shape and for `tools/compare.py`, use the normal pictures.
+- **Fur arrows** were read from the strands in the drawing. Dark blue is a clear reading, light blue is a guess. The **lengths** were measured by eye with a ruler, in pixels on the 1200 x 1200 pictures, so take them as about right, not exact.
 
 ## Problems found, and what to follow
 
@@ -60,14 +70,20 @@ It prints pass or fail and saves a picture showing what is wrong and where. The 
 
 ## What a full character set needs
 
-We learned this by building the sloth in 3D from these drawings. New characters should have all of it from the start. Finish and approve one full set before drawing many.
+We learned this by building the sloth in 3D from these drawings. New characters should have all of it from the start.
 
-1. **Views:** front, side, back and three-quarter. Without the three-quarter view the shape of the face is a guess.
-2. **One design in every view:** same fur colour, same claws, same buttons, same arm pose, same height.
-3. **Flat, even light.** Warm or blue light painted into the drawing hides the real colours.
-4. **Real close-ups** of the eyes, nose, mouth, hands and feet, drawn larger. Not crops.
-5. **A fur guide:** which way the fur grows, and how long it is on each part.
-6. **Arms a little away from the body,** so the clothes and the sides can be seen.
-7. **Faces for the game:** eyes closed, happy, sad, surprised, talking.
-8. **Parts that are normally hidden:** inside of the mouth, soles of the feet, body under the clothes.
-9. **Size:** at least 2000 pixels tall. The largest one here is 1152.
+| | These five characters | New characters |
+|---|---|---|
+| Front, side, back | Yes | Draw |
+| Same design in every view | Mostly. Differences are listed above | Must be right |
+| Even light | Yes, made from the drawings | Draw it that way |
+| Correct colours | Yes | Read from the finished drawing |
+| Fur direction and length | Yes | Draw |
+| Three-quarter view | **Missing** | Draw |
+| Faces for the game | **Missing** | Draw |
+| Real close-ups | **Missing** | Draw |
+| Hidden parts | **Missing** | Draw |
+| Arms a little away from the body | **No** | Draw it that way |
+| At least 2000 pixels tall | **No**, about 900 to 1050 | Draw at 3000 x 3000 |
+
+How to draw them: [`new-character/README.md`](new-character/README.md).
