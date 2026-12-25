@@ -22,3 +22,11 @@ Shy and sweet, with blushing cheeks. Cherry-red wool duffle coat with two rope t
 ![hedgehog](hedgehog.jpg)
 
 Picture without background: [`front.png`](../characters/hedgehog/front.png)
+
+## Polar bear
+
+Brave and confident, with ice-blue eyes. Royal-blue quilted puffer jacket with silver zips.
+
+![polar-bear](polar-bear.jpg)
+
+Picture without background: [`front.png`](../characters/polar-bear/front.png)
