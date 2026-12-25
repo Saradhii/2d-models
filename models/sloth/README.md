@@ -1,5 +1,7 @@
 # Sloth, first 3D try
 
+**For the game, use [`game/`](game/README.md).** This page is about the heavy, high-quality model.
+
 ![Drawing and model side by side](renders/compare_front.png)
 
 This is a real 3D model, not a picture: body, eyes, eyelids, nose, claws, pyjamas, buttons and about 312,000 fur strands.
@@ -42,5 +44,7 @@ The lamps were set by calculation to match the three drawings. Stripe positions,
 2. **Side of the face.** This is the weakest view. In the side drawing the eye is bigger and further back, and the cheek is not covered by fur. The fur there is also lighter.
 3. **Clothes.** No real folds yet. The collar notch, the seams on the trousers and back, and the cloth weave are missing or too weak.
 4. **Hands and feet.** Claws are simpler than in the drawing.
-5. **Game version.** This is the high-quality version. The fur strands are too heavy for most games and do not export to GLB or FBX. A game needs a lighter copy with fur made from flat cards or shells.
-6. **Movement.** There is no skeleton yet, so he cannot walk or blink.
+
+## Game version
+
+This model is too heavy for a game. The light one, with a skeleton and movements, is in [`game/`](game/README.md).

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Try the sloth</title><meta name="claude:search" content="A small playable 3D scene. A cozy sloth in striped purple pyjamas stands in a green meadow with mushrooms, seen from behind like in a game. Walk, run and jump him with the keys or a touch pad, press buttons to make him wave or fall asleep, or look around him. Character viewer, three.js model test.">
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:transparent;font:500 15px/1.4 system-ui,sans-serif;color:#3b2f4a;-webkit-user-select:none;user-select:none}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#ui[hidden]{display:none}.bar{position:fixed;left:0;right:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:12px 12px calc(12px + env(safe-area-inset-bottom))}.top{top:0}.bot{bottom:0}
+button{font:inherit;color:inherit;border:0;border-radius:999px;padding:10px 16px;min-height:44px;background:#fffc;box-shadow:0 1px 4px #3b2f4a33;cursor:pointer}button:hover{background:#fff}button[aria-pressed=true]{background:#7e5fae;color:#fff}button:focus-visible{outline:3px solid #7e5fae;outline-offset:2px}
+#help{position:fixed;left:16px;top:16px;max-width:230px;font-size:13px}#fps{position:fixed;right:16px;top:16px;font-size:12px;opacity:.75}
+#pad{position:fixed;right:18px;bottom:calc(84px + env(safe-area-inset-bottom));width:112px;height:112px;border-radius:50%;background:#fff7;touch-action:none;display:none;align-items:center;justify-content:center}#pad i{width:46px;height:46px;border-radius:50%;background:#7e5fae;display:block}
+@media(pointer:coarse){#pad{display:flex}.keys{display:none}}#msg{position:fixed;inset:auto 0 45%;text-align:center}
+@media(max-width:600px){#help{display:none}#pad{bottom:calc(136px + env(safe-area-inset-bottom))}button{padding:8px 12px;font-size:14px}}
+</style></head><body><canvas id="c" aria-label="The sloth in 3D"></canvas><div id="msg" role="status"></div>
+<div id="ui" hidden><div id="help"><span class="keys">Arrow keys or WASD: walk<br>Shift: run &nbsp; Space: jump</span></div><div id="fps"></div>
+<div class="bar bot"><button data-clip="Idle">Stand</button><button data-clip="Walk">Walk</button><button data-clip="Run">Run</button><button data-clip="Jump">Jump</button><button data-clip="Wave">Wave</button><button data-clip="Sleepy">Fall asleep</button><button id="view">Look around him</button></div><div id="pad" aria-label="Move"><i></i></div></div>
+<!--SCRIPT--></body></html>
