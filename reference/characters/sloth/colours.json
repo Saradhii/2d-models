@@ -1,0 +1,200 @@
+{
+ "note": "Read from the drawings. mid = use as the base colour (well-lit part of the area). shadow/light = how the painted light changes it.",
+ "colours": [
+  {
+   "part": "fur, arms",
+   "mid": "#9E7A6B",
+   "shadow": "#684539",
+   "light": "#B59080",
+   "from_view": "front",
+   "from_box": [
+    110,
+    720,
+    170,
+    810
+   ]
+  },
+  {
+   "part": "fur, back of head",
+   "mid": "#B39886",
+   "shadow": "#635248",
+   "light": "#C2A895",
+   "from_view": "back",
+   "from_box": [
+    310,
+    120,
+    470,
+    260
+   ]
+  },
+  {
+   "part": "fur, neck",
+   "mid": "#997C6A",
+   "shadow": "#715647",
+   "light": "#AD8F7C",
+   "from_view": "front",
+   "from_box": [
+    400,
+    515,
+    500,
+    560
+   ]
+  },
+  {
+   "part": "face, cream",
+   "mid": "#F8E7C8",
+   "shadow": "#ECDBC2",
+   "light": "#FAEACB",
+   "from_view": "front",
+   "from_box": [
+    400,
+    215,
+    500,
+    265
+   ]
+  },
+  {
+   "part": "chin, cream",
+   "mid": "#C1A494",
+   "shadow": "#B89A8D",
+   "light": "#CFAF99",
+   "from_view": "front",
+   "from_box": [
+    380,
+    420,
+    540,
+    470
+   ]
+  },
+  {
+   "part": "eye patch",
+   "mid": "#825746",
+   "shadow": "#784C3B",
+   "light": "#885D4C",
+   "from_view": "front",
+   "from_box": [
+    268,
+    330,
+    305,
+    365
+   ]
+  },
+  {
+   "part": "eye, amber iris",
+   "mid": "#974F26",
+   "shadow": "#844320",
+   "light": "#9A5128",
+   "from_view": "front",
+   "from_box": [
+    338,
+    313,
+    362,
+    321
+   ]
+  },
+  {
+   "part": "eye white",
+   "mid": "#F9F0DE",
+   "shadow": "#F6EBD9",
+   "light": "#FAF1DF",
+   "from_view": "front",
+   "from_box": [
+    313,
+    292,
+    321,
+    312
+   ]
+  },
+  {
+   "part": "nose",
+   "mid": "#534C49",
+   "shadow": "#363433",
+   "light": "#6A6057",
+   "from_view": "front",
+   "from_box": [
+    440,
+    298,
+    485,
+    315
+   ]
+  },
+  {
+   "part": "pyjama, light stripe",
+   "mid": "#D8B4DF",
+   "shadow": "#CBA7D5",
+   "light": "#DDB8E3",
+   "from_view": "front",
+   "from_box": [
+    275,
+    720,
+    425,
+    820
+   ]
+  },
+  {
+   "part": "pyjama, dark stripe",
+   "mid": "#C8A4D8",
+   "shadow": "#B593C9",
+   "light": "#CEA9DC",
+   "from_view": "front",
+   "from_box": [
+    275,
+    720,
+    425,
+    820
+   ]
+  },
+  {
+   "part": "pyjama trim",
+   "mid": "#C59ECF",
+   "shadow": "#B68EC1",
+   "light": "#CCA5D5",
+   "from_view": "front",
+   "from_box": [
+    262,
+    1037,
+    300,
+    1045
+   ]
+  },
+  {
+   "part": "button",
+   "mid": "#B696D3",
+   "shadow": "#A281BF",
+   "light": "#C3A2DB",
+   "from_view": "front",
+   "from_box": [
+    451,
+    617,
+    474,
+    637
+   ]
+  },
+  {
+   "part": "foot skin",
+   "mid": "#CD8563",
+   "shadow": "#B26F51",
+   "light": "#D6916E",
+   "from_view": "front",
+   "from_box": [
+    264,
+    1060,
+    318,
+    1070
+   ]
+  },
+  {
+   "part": "claws",
+   "mid": "#53423A",
+   "shadow": "#2E2421",
+   "light": "#6F564B",
+   "from_view": "front",
+   "from_box": [
+    283,
+    1078,
+    300,
+    1098
+   ]
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "note": "Read from the drawings. mid = use as the base colour (well-lit part of the area). shadow/light = how the painted light changes it.",
+ "colours": [
+  {
+   "part": "fur, forehead",
+   "mid": "#C78356",
+   "shadow": "#B37044",
+   "light": "#CE8A5D",
+   "from_view": "front",
+   "from_box": [
+    430,
+    300,
+    480,
+    350
+   ]
+  },
+  {
+   "part": "fur, cheek",
+   "mid": "#E3A876",
+   "shadow": "#D29363",
+   "light": "#E8B281",
+   "from_view": "front",
+   "from_box": [
+    290,
+    450,
+    340,
+    500
+   ]
+  },
+  {
+   "part": "fur, back of head",
+   "mid": "#CF8E67",
+   "shadow": "#B7734E",
+   "light": "#D79871",
+   "from_view": "back",
+   "from_box": [
+    300,
+    240,
+    370,
+    330
+   ]
+  },
+  {
+   "part": "cream round eyes",
+   "mid": "#F8DAAF",
+   "shadow": "#F2CB9A",
+   "light": "#F9DFB5",
+   "from_view": "front",
+   "from_box": [
+    382,
+    318,
+    396,
+    336
+   ]
+  },
+  {
+   "part": "cream chin",
+   "mid": "#D7B99F",
+   "shadow": "#D0B297",
+   "light": "#DCBEA3",
+   "from_view": "front",
+   "from_box": [
+    425,
+    535,
+    490,
+    562
+   ]
+  },
+  {
+   "part": "belly",
+   "mid": "#CCAD96",
+   "shadow": "#C1A087",
+   "light": "#D1B59E",
+   "from_view": "front",
+   "from_box": [
+    420,
+    930,
+    490,
+    1000
+   ]
+  },
+  {
+   "part": "ear, inside",
+   "mid": "#A25F48",
+   "shadow": "#9F5C46",
+   "light": "#A36048",
+   "from_view": "front",
+   "from_box": [
+    210,
+    560,
+    240,
+    600
+   ]
+  },
+  {
+   "part": "ear, dark tip",
+   "mid": "#613B25",
+   "shadow": "#57331E",
+   "light": "#654029",
+   "from_view": "front",
+   "from_box": [
+    168,
+    628,
+    186,
+    650
+   ]
+  },
+  {
+   "part": "eyebrow",
+   "mid": "#885E47",
+   "shadow": "#744A32",
+   "light": "#92674E",
+   "from_view": "front",
+   "from_box": [
+    350,
+    284,
+    386,
+    294
+   ]
+  },
+  {
+   "part": "eye, green iris",
+   "mid": "#58AE7D",
+   "shadow": "#4D9872",
+   "light": "#5EB682",
+   "from_view": "front",
+   "from_box": [
+    343,
+    386,
+    349,
+    406
+   ]
+  },
+  {
+   "part": "eye white",
+   "mid": "#FBFBEE",
+   "shadow": "#F9F7E8",
+   "light": "#FBFBF0",
+   "from_view": "front",
+   "from_box": [
+    326,
+    385,
+    337,
+    410
+   ]
+  },
+  {
+   "part": "nose, pink",
+   "mid": "#E99181",
+   "shadow": "#DB7E74",
+   "light": "#ED9687",
+   "from_view": "front",
+   "from_box": [
+    441,
+    462,
+    470,
+    469
+   ]
+  },
+  {
+   "part": "teeth",
+   "mid": "#D8C8BA",
+   "shadow": "#CFBBAF",
+   "light": "#DBCABD",
+   "from_view": "front",
+   "from_box": [
+    440,
+    502,
+    470,
+    511
+   ]
+  },
+  {
+   "part": "coat, lit side",
+   "mid": "#FAE17B",
+   "shadow": "#F5CF65",
+   "light": "#FBE37C",
+   "from_view": "front",
+   "from_box": [
+    290,
+    900,
+    345,
+    950
+   ]
+  },
+  {
+   "part": "coat, shaded side",
+   "mid": "#CEA048",
+   "shadow": "#CB9E47",
+   "light": "#CFA148",
+   "from_view": "front",
+   "from_box": [
+    540,
+    920,
+    590,
+    965
+   ]
+  },
+  {
+   "part": "coat, back",
+   "mid": "#EDCC6B",
+   "shadow": "#D8B04A",
+   "light": "#F3DD97",
+   "from_view": "back",
+   "from_box": [
+    300,
+    540,
+    470,
+    580
+   ]
+  },
+  {
+   "part": "coat lining",
+   "mid": "#F6E6CF",
+   "shadow": "#E9D4BF",
+   "light": "#F7E9D0",
+   "from_view": "front",
+   "from_box": [
+    312,
+    590,
+    340,
+    612
+   ]
+  },
+  {
+   "part": "sweater, navy",
+   "mid": "#33374E",
+   "shadow": "#25283D",
+   "light": "#3A3E55",
+   "from_view": "front",
+   "from_box": [
+    410,
+    775,
+    505,
+    792
+   ]
+  },
+  {
+   "part": "sweater, cream",
+   "mid": "#E0CDB8",
+   "shadow": "#C5AF98",
+   "light": "#E8D6C2",
+   "from_view": "front",
+   "from_box": [
+    410,
+    749,
+    505,
+    763
+   ]
+  },
+  {
+   "part": "button",
+   "mid": "#D59568",
+   "shadow": "#B97C55",
+   "light": "#E0A778",
+   "from_view": "front",
+   "from_box": [
+    361,
+    694,
+    378,
+    711
+   ]
+  },
+  {
+   "part": "toes",
+   "mid": "#F0D4A9",
+   "shadow": "#BB946F",
+   "light": "#F5DFB8",
+   "from_view": "front",
+   "from_box": [
+    262,
+    1080,
+    290,
+    1098
+   ]
+  },
+  {
+   "part": "tail, centre",
+   "mid": "#B4714B",
+   "shadow": "#975736",
+   "light": "#BC7851",
+   "from_view": "back",
+   "from_box": [
+    370,
+    605,
+    400,
+    635
+   ]
+  },
+  {
+   "part": "tail, pale rim",
+   "mid": "#EED1AB",
+   "shadow": "#E5B68A",
+   "light": "#F0D9B6",
+   "from_view": "back",
+   "from_box": [
+    347,
+    612,
+    354,
+    638
+   ]
+  }
+ ]
+}

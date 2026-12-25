@@ -1,0 +1,252 @@
+{
+ "note": "Read from the drawings. mid = use as the base colour (well-lit part of the area). shadow/light = how the painted light changes it.",
+ "colours": [
+  {
+   "part": "fur, golden",
+   "mid": "#F2C783",
+   "shadow": "#D79554",
+   "light": "#F6D897",
+   "from_view": "front",
+   "from_box": [
+    180,
+    620,
+    250,
+    720
+   ]
+  },
+  {
+   "part": "fur, back of head",
+   "mid": "#E1B374",
+   "shadow": "#AE764A",
+   "light": "#E7C285",
+   "from_view": "back",
+   "from_box": [
+    330,
+    130,
+    430,
+    230
+   ]
+  },
+  {
+   "part": "fur, brow patch",
+   "mid": "#F1CA8A",
+   "shadow": "#CD8B50",
+   "light": "#F7E3B1",
+   "from_view": "front",
+   "from_box": [
+    340,
+    180,
+    370,
+    240
+   ]
+  },
+  {
+   "part": "forehead stripe, white",
+   "mid": "#DDC2A5",
+   "shadow": "#C5A180",
+   "light": "#E7D0B3",
+   "from_view": "front",
+   "from_box": [
+    455,
+    185,
+    478,
+    235
+   ]
+  },
+  {
+   "part": "muzzle, pale edge",
+   "mid": "#F9F1D4",
+   "shadow": "#F5E3BB",
+   "light": "#F9F3DB",
+   "from_view": "front",
+   "from_box": [
+    322,
+    330,
+    345,
+    370
+   ]
+  },
+  {
+   "part": "muzzle, middle",
+   "mid": "#DDB17C",
+   "shadow": "#C69260",
+   "light": "#E5BB84",
+   "from_view": "front",
+   "from_box": [
+    380,
+    330,
+    420,
+    370
+   ]
+  },
+  {
+   "part": "beard",
+   "mid": "#D0A06B",
+   "shadow": "#B6885D",
+   "light": "#DAAA72",
+   "from_view": "front",
+   "from_box": [
+    440,
+    460,
+    500,
+    520
+   ]
+  },
+  {
+   "part": "chest, white",
+   "mid": "#D3B89C",
+   "shadow": "#AF927D",
+   "light": "#DFC7AB",
+   "from_view": "front",
+   "from_box": [
+    430,
+    680,
+    520,
+    790
+   ]
+  },
+  {
+   "part": "ear, reddish",
+   "mid": "#E1A271",
+   "shadow": "#C98558",
+   "light": "#E5AE80",
+   "from_view": "front",
+   "from_box": [
+    245,
+    330,
+    290,
+    385
+   ]
+  },
+  {
+   "part": "eye, brown iris",
+   "mid": "#864824",
+   "shadow": "#7D4420",
+   "light": "#894925",
+   "from_view": "front",
+   "from_box": [
+    404,
+    247,
+    418,
+    250
+   ]
+  },
+  {
+   "part": "eye white",
+   "mid": "#F9F1DB",
+   "shadow": "#F7ECD4",
+   "light": "#F8F2DC",
+   "from_view": "front",
+   "from_box": [
+    384,
+    232,
+    394,
+    252
+   ]
+  },
+  {
+   "part": "nose",
+   "mid": "#413934",
+   "shadow": "#23201D",
+   "light": "#5F5249",
+   "from_view": "front",
+   "from_box": [
+    440,
+    276,
+    500,
+    298
+   ]
+  },
+  {
+   "part": "tongue",
+   "mid": "#B2615B",
+   "shadow": "#763938",
+   "light": "#C46E65",
+   "from_view": "front",
+   "from_box": [
+    445,
+    398,
+    495,
+    424
+   ]
+  },
+  {
+   "part": "mouth, dark",
+   "mid": "#080304",
+   "shadow": "#070204",
+   "light": "#080404",
+   "from_view": "front",
+   "from_box": [
+    420,
+    388,
+    428,
+    398
+   ]
+  },
+  {
+   "part": "backpack, green",
+   "mid": "#92966B",
+   "shadow": "#6F7453",
+   "light": "#9C9F71",
+   "from_view": "back",
+   "from_box": [
+    340,
+    250,
+    440,
+    330
+   ]
+  },
+  {
+   "part": "strap, green",
+   "mid": "#A49266",
+   "shadow": "#94845A",
+   "light": "#AA976B",
+   "from_view": "front",
+   "from_box": [
+    286,
+    500,
+    300,
+    570
+   ]
+  },
+  {
+   "part": "leather trim",
+   "mid": "#CB8E71",
+   "shadow": "#C5876A",
+   "light": "#CB9273",
+   "from_view": "back",
+   "from_box": [
+    316,
+    303,
+    328,
+    317
+   ]
+  },
+  {
+   "part": "claws",
+   "mid": "#524234",
+   "shadow": "#322318",
+   "light": "#685748",
+   "from_view": "front",
+   "from_box": [
+    306,
+    1086,
+    315,
+    1104
+   ]
+  },
+  {
+   "part": "paws",
+   "mid": "#E1BD95",
+   "shadow": "#BC926B",
+   "light": "#E9C8A2",
+   "from_view": "front",
+   "from_box": [
+    290,
+    1050,
+    350,
+    1078
+   ]
+  }
+ ]
+}
