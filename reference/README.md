@@ -43,7 +43,13 @@ Use the pictures in `reference/characters/`. They replace the ones in `models-pa
 
 ## Check your work
 
-Render the model from the front, side and back with a transparent background and a long lens (almost no perspective), then:
+Render the model from the front, side and back with a transparent background, then run the check below.
+
+Use this camera. We worked it out from the sloth drawings, and our sloth model lines up with it. The other four characters have not been tested yet:
+
+- height: the middle of the body, looking straight ahead (not down)
+- distance: about 2.6 times the body height, so there is a little perspective
+- picture: 1200 x 1200, with the character's height and feet where they are in `front.png`
 
 ```
 pip install pillow numpy
