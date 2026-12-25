@@ -30,3 +30,11 @@ Brave and confident, with ice-blue eyes. Royal-blue quilted puffer jacket with s
 ![polar-bear](polar-bear.jpg)
 
 Picture without background: [`front.png`](../characters/polar-bear/front.png)
+
+## Penguin
+
+Very proud, with a small closed-beak smile. Burgundy velvet waistcoat with gold buttons and a matching bow tie.
+
+![penguin](penguin.jpg)
+
+Picture without background: [`front.png`](../characters/penguin/front.png)
