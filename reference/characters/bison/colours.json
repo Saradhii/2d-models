@@ -1,0 +1,239 @@
+{
+ "note": "Read from the drawings. mid = use as the base colour (well-lit part of the area). shadow/light = how the painted light changes it.",
+ "colours": [
+  {
+   "part": "curls",
+   "mid": "#603B2C",
+   "shadow": "#3C1D11",
+   "light": "#714A3A",
+   "from_view": "front",
+   "from_box": [
+    400,
+    140,
+    540,
+    210
+   ]
+  },
+  {
+   "part": "fur, back of head",
+   "mid": "#613B2D",
+   "shadow": "#3A1C11",
+   "light": "#6B4436",
+   "from_view": "back",
+   "from_box": [
+    310,
+    130,
+    430,
+    260
+   ]
+  },
+  {
+   "part": "fur, beard",
+   "mid": "#4C3025",
+   "shadow": "#28140D",
+   "light": "#583A2E",
+   "from_view": "front",
+   "from_box": [
+    420,
+    560,
+    520,
+    610
+   ]
+  },
+  {
+   "part": "fur, legs",
+   "mid": "#46281D",
+   "shadow": "#3C2219",
+   "light": "#472A1F",
+   "from_view": "front",
+   "from_box": [
+    300,
+    940,
+    400,
+    990
+   ]
+  },
+  {
+   "part": "face skin",
+   "mid": "#AD7159",
+   "shadow": "#8E5740",
+   "light": "#B67960",
+   "from_view": "front",
+   "from_box": [
+    445,
+    300,
+    480,
+    335
+   ]
+  },
+  {
+   "part": "muzzle, peach",
+   "mid": "#AD7456",
+   "shadow": "#A76B4E",
+   "light": "#B67A5A",
+   "from_view": "front",
+   "from_box": [
+    400,
+    495,
+    530,
+    525
+   ]
+  },
+  {
+   "part": "nose",
+   "mid": "#85766D",
+   "shadow": "#73635B",
+   "light": "#918177",
+   "from_view": "front",
+   "from_box": [
+    440,
+    362,
+    500,
+    385
+   ]
+  },
+  {
+   "part": "eyebrow",
+   "mid": "#2D251E",
+   "shadow": "#281F16",
+   "light": "#302821",
+   "from_view": "front",
+   "from_box": [
+    375,
+    248,
+    430,
+    258
+   ]
+  },
+  {
+   "part": "eye, brown iris",
+   "mid": "#7F2E0E",
+   "shadow": "#532212",
+   "light": "#863412",
+   "from_view": "front",
+   "from_box": [
+    395,
+    306,
+    400,
+    320
+   ]
+  },
+  {
+   "part": "eye white",
+   "mid": "#FBFBEF",
+   "shadow": "#F8F5E7",
+   "light": "#FBFCF0",
+   "from_view": "front",
+   "from_box": [
+    528,
+    290,
+    545,
+    325
+   ]
+  },
+  {
+   "part": "horn, cream",
+   "mid": "#E3CFB0",
+   "shadow": "#978063",
+   "light": "#E7DCC6",
+   "from_view": "front",
+   "from_box": [
+    208,
+    185,
+    262,
+    235
+   ]
+  },
+  {
+   "part": "horn, dark tip",
+   "mid": "#72665A",
+   "shadow": "#534C43",
+   "light": "#796B60",
+   "from_view": "front",
+   "from_box": [
+    200,
+    132,
+    218,
+    170
+   ]
+  },
+  {
+   "part": "ear, inside",
+   "mid": "#5A3227",
+   "shadow": "#532D25",
+   "light": "#5F3429",
+   "from_view": "front",
+   "from_box": [
+    230,
+    312,
+    265,
+    330
+   ]
+  },
+  {
+   "part": "cardigan",
+   "mid": "#749756",
+   "shadow": "#56783A",
+   "light": "#7DA15F",
+   "from_view": "front",
+   "from_box": [
+    560,
+    680,
+    690,
+    820
+   ]
+  },
+  {
+   "part": "cardigan, back",
+   "mid": "#597D3F",
+   "shadow": "#415C28",
+   "light": "#628948",
+   "from_view": "back",
+   "from_box": [
+    310,
+    340,
+    470,
+    480
+   ]
+  },
+  {
+   "part": "wooden button",
+   "mid": "#D49264",
+   "shadow": "#986236",
+   "light": "#E5A477",
+   "from_view": "front",
+   "from_box": [
+    461,
+    647,
+    491,
+    677
+   ]
+  },
+  {
+   "part": "hand",
+   "mid": "#A7674C",
+   "shadow": "#955B45",
+   "light": "#AB6A4E",
+   "from_view": "front",
+   "from_box": [
+    135,
+    880,
+    165,
+    908
+   ]
+  },
+  {
+   "part": "hooves",
+   "mid": "#28231C",
+   "shadow": "#1C1610",
+   "light": "#302D27",
+   "from_view": "front",
+   "from_box": [
+    325,
+    1055,
+    385,
+    1080
+   ]
+  }
+ ]
+}

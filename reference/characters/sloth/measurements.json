@@ -1,0 +1,149 @@
+{
+ "canvas": [
+  1200,
+  1200
+ ],
+ "ground_line_y": 1140,
+ "views": {
+  "front": {
+   "scale_from_original": 1.0,
+   "offset": [
+    144,
+    33
+   ],
+   "outline_box": [
+    217,
+    130,
+    984,
+    1140
+   ]
+  },
+  "side": {
+   "scale_from_original": 1.5188,
+   "offset": [
+    14,
+    39
+   ],
+   "outline_box": [
+    339,
+    131,
+    860,
+    1140
+   ]
+  },
+  "back": {
+   "scale_from_original": 1.5211,
+   "offset": [
+    18,
+    40
+   ],
+   "outline_box": [
+    221,
+    132,
+    988,
+    1140
+   ]
+  }
+ },
+ "height_px": 1010,
+ "front_features": {
+  "eye_left": {
+   "box": [
+    454,
+    299,
+    522,
+    360
+   ]
+  },
+  "iris_left": {
+   "circle": [
+    494,
+    329,
+    28
+   ]
+  },
+  "pupil_left": {
+   "circle": [
+    495,
+    325,
+    20
+   ]
+  },
+  "eye_right": {
+   "box": [
+    680,
+    296,
+    745,
+    359
+   ]
+  },
+  "iris_right": {
+   "circle": [
+    707,
+    327,
+    28
+   ]
+  },
+  "pupil_right": {
+   "circle": [
+    705,
+    324,
+    21
+   ]
+  },
+  "nose": {
+   "box": [
+    562,
+    323,
+    648,
+    382
+   ]
+  },
+  "mouth_corner_left": {
+   "point": [
+    522,
+    396
+   ]
+  },
+  "mouth_corner_right": {
+   "point": [
+    685,
+    395
+   ]
+  },
+  "mouth_lowest": {
+   "point": [
+    604,
+    416
+   ]
+  },
+  "button_1": {
+   "circle": [
+    607,
+    660,
+    14
+   ]
+  },
+  "button_2": {
+   "circle": [
+    606,
+    762,
+    14
+   ]
+  },
+  "button_3": {
+   "circle": [
+    605,
+    878,
+    14
+   ]
+  }
+ },
+ "key_proportions_as_part_of_height": {
+  "eye_centre_spacing": 0.2223,
+  "eye_width": 0.0658,
+  "eyes_above_ground": 0.8035,
+  "nose_width": 0.0851,
+  "mouth_width": 0.1614
+ }
+}

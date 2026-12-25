@@ -1,0 +1,62 @@
+# Approved reference: start here
+
+The goal: 3D models for a cozy game that look exactly like these characters. **Cuteness comes first**, so the face matters most.
+
+Use the pictures in `reference/characters/`. They replace the ones in `models-pack.zip`, which is kept only as the original source.
+
+## What is in each character folder
+
+| File | What it is for |
+|---|---|
+| `front.png` `side.png` `back.png` | Clean pictures with no background. All 1200 x 1200, same height, feet on the same line (y = 1140) |
+| `turnaround.jpg` | All three views next to each other with height lines |
+| `colours.png` / `colours.json` | The right colours, with the exact place each was read from |
+| `measurements.json` | Positions of eyes, nose, mouth and more, in pixels on `front.png` |
+
+"left" and "right" always mean the side of the **picture**. The front views are at their original size; only the background was removed. Side and back views were smaller, so they were enlarged about 1.1 to 1.55 times and are a little softer.
+
+## Problems found, and what to follow
+
+| Character | Problem in the original pack | Follow this |
+|---|---|---|
+| Rabbit | Two different designs | Navy collar, brown buttons on one side only (`front.png`). Ignore both `red-scarf-friends` pictures |
+| Rabbit | Dark line down the back of the head, small grey bits above the ears | Drawing mistakes. Do not model them |
+| Dog | Arms bent forward in the side view, hanging in front and back | Arms hang down. The side view here was corrected, using the dog's own fur |
+| Dog | Tail looks different in each view | It is a tail that moves. Use the side view for its shape and size |
+| Fox | Tail tip is white in front and side, almost grey in back | White tip |
+| Fox | Bright white edge around the back and side views | That is light, not fur colour |
+| Sloth | Long claws in front and back, almost hidden in the side view | Long claws, three per hand (`front.png`) |
+| Sloth | Fur is browner in front, paler in side and back | Front colours |
+| All | Old colour sheets had wrong colours: orange raincoat, near-black tongue | `colours.json` here |
+| All | Close-ups were plain crops with no extra detail | Zoom into the views here |
+| All | Floor shadows and grey backgrounds in the pictures | Removed |
+
+**When two views disagree, the front view wins.**
+
+## Rules for building a model
+
+1. Match the face first: eye size, eye spacing, the white dot in each eye, nose, mouth.
+2. Then the outline from the front, side and back.
+3. Then colours, using `colours.json`. The drawings have light painted in: use `mid` as the base colour and let your lights make the rest.
+4. Fur must match in length, direction, colour and softness. Single hairs do not need to match.
+5. Keep the characters' sizes compared to each other. The rabbit is the shortest.
+
+## Check your work
+
+Render the model from the front, side and back with a transparent background and a long lens (almost no perspective), then:
+
+```
+pip install pillow numpy
+python tools/compare.py sloth front my_render.png
+```
+
+It prints pass or fail and saves a picture showing what is wrong and where. The limits are a starting point. Passing is needed, but a person must still look and say "that's them".
+
+## Still missing
+
+These need new drawings; they cannot be made from the ones we have:
+
+- a three-quarter view of each character
+- faces: happy, sad, surprised, eyes closed, talking
+- the inside of the mouth, the soles of the feet, and the body under the clothes
+- larger originals (the biggest is 1152 pixels tall)
