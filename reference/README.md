@@ -58,11 +58,16 @@ python tools/compare.py sloth front my_render.png
 
 It prints pass or fail and saves a picture showing what is wrong and where. The limits are a starting point. Passing is needed, but a person must still look and say "that's them".
 
-## Still missing
+## What a full character set needs
 
-These need new drawings; they cannot be made from the ones we have:
+We learned this by building the sloth in 3D from these drawings. New characters should have all of it from the start. Finish and approve one full set before drawing many.
 
-- a three-quarter view of each character
-- faces: happy, sad, surprised, eyes closed, talking
-- the inside of the mouth, the soles of the feet, and the body under the clothes
-- larger originals (the biggest is 1152 pixels tall)
+1. **Views:** front, side, back and three-quarter. Without the three-quarter view the shape of the face is a guess.
+2. **One design in every view:** same fur colour, same claws, same buttons, same arm pose, same height.
+3. **Flat, even light.** Warm or blue light painted into the drawing hides the real colours.
+4. **Real close-ups** of the eyes, nose, mouth, hands and feet, drawn larger. Not crops.
+5. **A fur guide:** which way the fur grows, and how long it is on each part.
+6. **Arms a little away from the body,** so the clothes and the sides can be seen.
+7. **Faces for the game:** eyes closed, happy, sad, surprised, talking.
+8. **Parts that are normally hidden:** inside of the mouth, soles of the feet, body under the clothes.
+9. **Size:** at least 2000 pixels tall. The largest one here is 1152.
