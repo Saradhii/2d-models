@@ -14,3 +14,11 @@ The picture is 942 pixels tall, below the 2000 asked for in the guide for new ch
 ![red-panda](red-panda.jpg)
 
 Picture without background: [`front.png`](../characters/red-panda/front.png)
+
+## Hedgehog
+
+Shy and sweet, with blushing cheeks. Cherry-red wool duffle coat with two rope toggles, and a crown of cream-tipped spines.
+
+![hedgehog](hedgehog.jpg)
+
+Picture without background: [`front.png`](../characters/hedgehog/front.png)
