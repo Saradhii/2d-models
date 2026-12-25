@@ -2,3 +2,4 @@ __pycache__/
 *.blend1
 node_modules/
 models/sloth/game/work/
+models/dog/game/work/
