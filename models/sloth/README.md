@@ -9,7 +9,7 @@ This is a real 3D model, not a picture: body, eyes, eyelids, nose, claws, pyjama
 | File | What it is |
 |---|---|
 | `sloth.blend` | The model. Open it in Blender 5.x. Camera and lights are already set. |
-| `renders/` | Front, side and back, plus side-by-side pictures with the drawings |
+| `renders/` | Front, side, back and three-quarter pictures, side-by-side pictures with the drawings, and `turning.mp4` |
 | `textures/` | Face and eye pictures |
 | `shapes.py`, `paint_face.py`, `build.py`, `render.py` | The scripts that make everything |
 
