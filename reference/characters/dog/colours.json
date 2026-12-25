@@ -211,15 +211,15 @@
   },
   {
    "part": "leather trim",
-   "mid": "#CB8E71",
-   "shadow": "#C5876A",
-   "light": "#CB9273",
-   "from_view": "back",
+   "mid": "#955B47",
+   "shadow": "#8B503B",
+   "light": "#9A604C",
+   "from_view": "side",
    "from_box": [
-    316,
-    303,
-    328,
-    317
+    321,
+    468,
+    343,
+    498
    ]
   },
   {

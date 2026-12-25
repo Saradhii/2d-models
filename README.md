@@ -3,6 +3,8 @@
 Reference art for five cozy-game characters (rabbit, dog, fox, bison, sloth), to be turned into 3D models.
 
 - **Start here:** [reference/README.md](reference/README.md), the approved drawings, colours, measurements and rules
-- [models/sloth](models/sloth/README.md) is our first 3D try: the sloth, as a Blender file
-- `tools/compare.py` checks a render of a 3D model against the drawing
+- **Drawing new characters:** [reference/new-character/README.md](reference/new-character/README.md), the family rules, a template and the list of pictures to draw
+- **Still missing for the first five:** [reference/still-to-draw.md](reference/still-to-draw.md)
+- **3D:** [models/sloth](models/sloth/README.md), the sloth in 3D
+- `tools/check_drawings.py` checks a new set of drawings, `tools/compare.py` checks a render of a 3D model against the drawing
 - `models-pack.zip` is the original art pack, unchanged

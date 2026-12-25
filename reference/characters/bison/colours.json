@@ -68,15 +68,15 @@
   },
   {
    "part": "muzzle, peach",
-   "mid": "#AD7456",
-   "shadow": "#A76B4E",
-   "light": "#B67A5A",
+   "mid": "#C98C6C",
+   "shadow": "#A46D54",
+   "light": "#EDB28C",
    "from_view": "front",
    "from_box": [
-    400,
-    495,
-    530,
-    525
+    370,
+    425,
+    560,
+    522
    ]
   },
   {
