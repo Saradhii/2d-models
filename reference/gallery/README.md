@@ -38,3 +38,11 @@ Very proud, with a small closed-beak smile. Burgundy velvet waistcoat with gold 
 ![penguin](penguin.jpg)
 
 Picture without background: [`front.png`](../characters/penguin/front.png)
+
+## Raccoon
+
+Mischievous, with a sly little smile and golden-green eyes. Turquoise zip hoodie, beige shorts and a big ringed tail.
+
+![raccoon](raccoon.jpg)
+
+Picture without background: [`front.png`](../characters/raccoon/front.png)
