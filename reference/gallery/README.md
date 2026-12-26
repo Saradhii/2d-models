@@ -190,3 +190,11 @@ Has just found a clue: one eyebrow raised, a knowing crooked smile and sharp haz
 ![mouse](mouse.jpg)
 
 Picture without background: [`front.png`](../characters/mouse/front.png)
+
+## Giraffe
+
+Daydreaming, with the head up in the clouds: a tiny absent-minded smile and soft lilac-brown eyes. Pale sky-blue shirt printed with small white clouds, and a long knitted scarf in mint, peach and cream with fringes.
+
+![giraffe](giraffe.jpg)
+
+Picture without background: [`front.png`](../characters/giraffe/front.png)
