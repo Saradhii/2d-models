@@ -150,3 +150,11 @@ Glamorous and theatrical, with a proud little smile and emerald eyes. Plum-purpl
 ![peacock](peacock.jpg)
 
 Picture without background: [`front.png`](../characters/peacock/front.png)
+
+## Bat
+
+Trying very hard to look scary, with fluffy frowning brows, ruby-red eyes and two tiny fangs. Black velvet coat over a dark red waistcoat and a white ruffled shirt, folded wings and huge pink ears.
+
+![bat](bat.jpg)
+
+Picture without background: [`front.png`](../characters/bat/front.png)
