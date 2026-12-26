@@ -214,3 +214,11 @@ Full of wonder, as if seeing the stars for the first time, with raised eyebrows,
 ![elephant](elephant.jpg)
 
 Picture without background: [`front.png`](../characters/elephant/front.png)
+
+## Walrus
+
+Telling a jolly sea story, with a happy open smile under a cream moustache and stormy sea-blue eyes. Navy captain's coat with gold buttons and gold braid on the sleeves, a cream knitted turtleneck and a white captain's cap.
+
+![walrus](walrus.jpg)
+
+Picture without background: [`front.png`](../characters/walrus/front.png)
