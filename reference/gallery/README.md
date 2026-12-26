@@ -62,3 +62,11 @@ Sleepy and content, with heavy eyelids and warm brown eyes. Fluffy pink bathrobe
 ![koala](koala.jpg)
 
 Picture without background: [`front.png`](../characters/koala/front.png)
+
+## Owl
+
+Thoughtful and wise, with amber eyes behind round gold glasses. Mustard tweed waistcoat with leather buttons over a white shirt.
+
+![owl](owl.jpg)
+
+Picture without background: [`front.png`](../characters/owl/front.png)
