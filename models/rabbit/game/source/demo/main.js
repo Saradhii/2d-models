@@ -2,6 +2,11 @@ import * as THREE from 'three';
 import { Character } from '../runtime/character.js';
 import glb from 'model.glb'; import front from 'front.webp'; import side from 'side.webp'; import back from 'back.webp';
 
+// pages with strict rules (an artifact, for example) forbid fetch, even for what is already in the page: hand it over directly
+const kept = new Map(), make = URL.createObjectURL.bind(URL), ask = window.fetch.bind(window);
+URL.createObjectURL = (b) => { const u = make(b); kept.set(u, b); return u; };
+window.fetch = (q, o) => { const b = kept.get(q.url ?? String(q)); return b ? Promise.resolve(new Response(b)) : ask(q, o); };
+
 const $ = (i) => document.getElementById(i), bytes = (d) => Uint8Array.from(atob(d.split(',')[1]), (c) => c.charCodeAt(0)), canvas = $('c');
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
 const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(24, 1, .1, 60), who = await Character.load(URL.createObjectURL(new Blob([bytes(glb)])), { fur: matchMedia('(pointer:coarse)').matches ? 'low' : 'high' }); scene.add(who.object); window.who = who;
