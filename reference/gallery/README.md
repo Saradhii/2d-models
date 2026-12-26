@@ -198,3 +198,11 @@ Daydreaming, with the head up in the clouds: a tiny absent-minded smile and soft
 ![giraffe](giraffe.jpg)
 
 Picture without background: [`front.png`](../characters/giraffe/front.png)
+
+## Lion
+
+Singing at the top of his voice, with the mouth wide open and blazing copper-orange eyes. Glittering violet sequin jacket with silver zips, black shirt, black leather trousers with a silver buckle, and a wild sunset-red mane.
+
+![lion](lion.jpg)
+
+Picture without background: [`front.png`](../characters/lion/front.png)
