@@ -1,0 +1,12 @@
+# Stage 2: turn a saved latent into a sharp picture, piece by piece.
+var {
+    latent_path = ""
+    output_path = ""
+    tile = 48
+}
+fn main() {
+    vae = load_vae("@LAB@/models/flux2-vae.safetensors", family = "flux2_klein", params_backend = "cpu")
+    latent = tensor::load(latent_path)
+    image = vae_decode(vae, dit_to_vae_latents(vae, latent), tiling = tiling(enabled = false, tile_size_w = tile, tile_size_h = tile, target_overlap = 0.25))
+    return {output = image::save(output_path, image)}
+}

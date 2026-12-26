@@ -1,0 +1,28 @@
+# Stage 1: draw and save the unfinished picture (latent) to disk. No decoding here.
+var {
+    lab = "@LAB@"
+    prompt = ""
+    reference_paths = []
+    latent_path = ""
+    width = 896
+    height = 1152
+    seed = 11
+    steps = 4
+}
+fn load_reference(path) { return image::to_f32(image::load(path), channels = 3) }
+fn encode_reference(pixels, vae, rng) { return vae_to_dit_latents(vae, vae_encode(vae, pixels, rng = rng)) }
+fn main() {
+    model = load_dit("@LAB@/models/flux-2-klein-4b-Q8_0.gguf", family = "flux2_klein", params_backend = "cpu", attn_type = "off")
+    text = load_text_encoder("@LAB@/models/Qwen3-4B-Q4_K_M.gguf", family = "flux2_klein", params_backend = "cpu")
+    vae = load_vae("@LAB@/models/flux2-vae.safetensors", family = "flux2_klein", params_backend = "cpu")
+    rng0 = make_rng("cuda", seed = seed)
+    base = tensor::zeros(latent_shape(vae, width = width, height = height))
+    refs = map(map(reference_paths, process = load_reference), process = encode_reference, vae = vae, rng = rng0)
+    condition = encode_prompt(text, prompt, width = width, height = height)
+    predict = predictor(model, condition, ref_latents = refs, ref_index_mode = "increase")
+    sigmas = make_sigmas(predict, latent = base, steps = steps, scheduler = "flux2")
+    rng = make_rng("cuda", seed = seed)
+    start = add_noise(predict, base, tensor::randn_like(base, rng = rng), sigma = sigmas[0])
+    latent = sample(start, sigmas, predict = predict, method = "euler", rng = rng)
+    return {latent = tensor::save(latent_path, latent)}
+}
