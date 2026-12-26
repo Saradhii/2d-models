@@ -86,3 +86,11 @@ Super excited, with a big open smile, two front teeth and bright green eyes. Ras
 ![squirrel](squirrel.jpg)
 
 Picture without background: [`front.png`](../characters/squirrel/front.png)
+
+## Capybara
+
+Blissfully relaxed, with soft brown eyes and a peaceful little smile. Deep teal tropical shirt with big white hibiscus flowers, and sand-coloured shorts.
+
+![capybara](capybara.jpg)
+
+Picture without background: [`front.png`](../characters/capybara/front.png)
