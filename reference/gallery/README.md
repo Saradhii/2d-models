@@ -174,3 +174,11 @@ Struck by a wonderful idea, with a delighted smile and turquoise eyes. Cream lin
 ![chameleon](chameleon.jpg)
 
 Picture without background: [`front.png`](../characters/chameleon/front.png)
+
+## Crocodile
+
+Proud of the dish of the day, with a big friendly grin of small round teeth and lime-yellow eyes. White chef's jacket with mint-green buttons, a mint neckerchief and a tall white chef's hat.
+
+![crocodile](crocodile.jpg)
+
+Picture without background: [`front.png`](../characters/crocodile/front.png)
