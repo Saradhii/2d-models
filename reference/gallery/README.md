@@ -46,3 +46,11 @@ Mischievous, with a sly little smile and golden-green eyes. Turquoise zip hoodie
 ![raccoon](raccoon.jpg)
 
 Picture without background: [`front.png`](../characters/raccoon/front.png)
+
+## Otter
+
+Playful, with a big laughing smile. Coral-orange life vest with a black buckle, a striped T-shirt and white shorts.
+
+![otter](otter.jpg)
+
+Picture without background: [`front.png`](../characters/otter/front.png)
