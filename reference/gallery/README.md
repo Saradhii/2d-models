@@ -158,3 +158,11 @@ Trying very hard to look scary, with fluffy frowning brows, ruby-red eyes and tw
 ![bat](bat.jpg)
 
 Picture without background: [`front.png`](../characters/bat/front.png)
+
+## Turtle
+
+Endlessly patient and kind, with a gentle smile and moss-green eyes. Sand-coloured explorer's shirt, rust-red neckerchief and khaki shorts, and a big brown shell with a tiny garden of moss, daisies and red mushrooms.
+
+![turtle](turtle.jpg)
+
+Picture without background: [`front.png`](../characters/turtle/front.png)
