@@ -166,3 +166,11 @@ Endlessly patient and kind, with a gentle smile and moss-green eyes. Sand-colour
 ![turtle](turtle.jpg)
 
 Picture without background: [`front.png`](../characters/turtle/front.png)
+
+## Chameleon
+
+Struck by a wonderful idea, with a delighted smile and turquoise eyes. Cream linen painter's smock with splashes of colour, a magenta beret, and skin that fades from lime green to turquoise and pink, with a spiral tail.
+
+![chameleon](chameleon.jpg)
+
+Picture without background: [`front.png`](../characters/chameleon/front.png)
