@@ -70,3 +70,11 @@ Thoughtful and wise, with amber eyes behind round gold glasses. Mustard tweed wa
 ![owl](owl.jpg)
 
 Picture without background: [`front.png`](../characters/owl/front.png)
+
+## Tiger
+
+Determined, with lowered brows and vivid green eyes. White cotton karate suit with a black belt, and a long striped tail.
+
+![tiger](tiger.jpg)
+
+Picture without background: [`front.png`](../characters/tiger/front.png)
