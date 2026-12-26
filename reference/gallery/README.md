@@ -54,3 +54,11 @@ Playful, with a big laughing smile. Coral-orange life vest with a black buckle, 
 ![otter](otter.jpg)
 
 Picture without background: [`front.png`](../characters/otter/front.png)
+
+## Koala
+
+Sleepy and content, with heavy eyelids and warm brown eyes. Fluffy pink bathrobe with a tied belt and two big pockets.
+
+![koala](koala.jpg)
+
+Picture without background: [`front.png`](../characters/koala/front.png)
