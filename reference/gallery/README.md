@@ -134,3 +134,11 @@ Giggling, with rosy cheeks and violet eyes. Knitted rainbow poncho with white fr
 ![alpaca](alpaca.jpg)
 
 Picture without background: [`front.png`](../characters/alpaca/front.png)
+
+## Frog
+
+Thrilled by speed, with a huge open smile and amber eyes. Shiny tomato-red racing suit with white stripes, a silver zip and a black-and-white chequered collar and cuffs.
+
+![frog](frog.jpg)
+
+Picture without background: [`front.png`](../characters/frog/front.png)
