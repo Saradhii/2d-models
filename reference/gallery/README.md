@@ -78,3 +78,11 @@ Determined, with lowered brows and vivid green eyes. White cotton karate suit wi
 ![tiger](tiger.jpg)
 
 Picture without background: [`front.png`](../characters/tiger/front.png)
+
+## Squirrel
+
+Super excited, with a big open smile, two front teeth and bright green eyes. Raspberry corduroy pinafore dress with a heart pocket over a white blouse, and a huge fluffy tail.
+
+![squirrel](squirrel.jpg)
+
+Picture without background: [`front.png`](../characters/squirrel/front.png)
