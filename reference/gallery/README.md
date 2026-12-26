@@ -110,3 +110,11 @@ Grumpy but lovable, with a deep frown and golden eyes. Charcoal herringbone wool
 ![goat](goat.jpg)
 
 Picture without background: [`front.png`](../characters/goat/front.png)
+
+## Beaver
+
+Hard-working and friendly, with honey-brown eyes and two big front teeth. Canvas work apron with leather straps and brass rivets over a red gingham shirt, a green knitted hat, and a wide scaly tail.
+
+![beaver](beaver.jpg)
+
+Picture without background: [`front.png`](../characters/beaver/front.png)
