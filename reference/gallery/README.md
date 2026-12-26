@@ -142,3 +142,11 @@ Thrilled by speed, with a huge open smile and amber eyes. Shiny tomato-red racin
 ![frog](frog.jpg)
 
 Picture without background: [`front.png`](../characters/frog/front.png)
+
+## Peacock
+
+Glamorous and theatrical, with a proud little smile and emerald eyes. Plum-purple velvet tailcoat with gold stitching and two rows of gold buttons, a cream silk scarf, and a full fan of tail feathers.
+
+![peacock](peacock.jpg)
+
+Picture without background: [`front.png`](../characters/peacock/front.png)
