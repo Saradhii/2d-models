@@ -182,3 +182,11 @@ Proud of the dish of the day, with a big friendly grin of small round teeth and 
 ![crocodile](crocodile.jpg)
 
 Picture without background: [`front.png`](../characters/crocodile/front.png)
+
+## Mouse
+
+Has just found a clue: one eyebrow raised, a knowing crooked smile and sharp hazel eyes. Checked caramel-brown tweed coat with two big buttons, a matching detective's hat, enormous pink ears and a long pink tail.
+
+![mouse](mouse.jpg)
+
+Picture without background: [`front.png`](../characters/mouse/front.png)
