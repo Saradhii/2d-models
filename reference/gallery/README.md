@@ -126,3 +126,11 @@ Gentle and tender, with big dark-brown eyes and long lashes. Peach dress with ti
 ![fawn](fawn.jpg)
 
 Picture without background: [`front.png`](../characters/fawn/front.png)
+
+## Alpaca
+
+Giggling, with rosy cheeks and violet eyes. Knitted rainbow poncho with white fringes, curly cream wool and colourful tassels hanging from the ears.
+
+![alpaca](alpaca.jpg)
+
+Picture without background: [`front.png`](../characters/alpaca/front.png)
