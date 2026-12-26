@@ -118,3 +118,11 @@ Hard-working and friendly, with honey-brown eyes and two big front teeth. Canvas
 ![beaver](beaver.jpg)
 
 Picture without background: [`front.png`](../characters/beaver/front.png)
+
+## Fawn
+
+Gentle and tender, with big dark-brown eyes and long lashes. Peach dress with tiny white flowers, a lace collar and pearl buttons, and a crown of daisies and pink blossoms.
+
+![fawn](fawn.jpg)
+
+Picture without background: [`front.png`](../characters/fawn/front.png)
