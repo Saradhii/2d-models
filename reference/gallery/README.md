@@ -222,3 +222,11 @@ Telling a jolly sea story, with a happy open smile under a cream moustache and s
 ![walrus](walrus.jpg)
 
 Picture without background: [`front.png`](../characters/walrus/front.png)
+
+## Axolotl
+
+Giddy with excitement about a new invention, with a beaming open smile and electric violet eyes. Shiny silver lab coat with teal buttons, a teal shirt and a yellow bow tie, rosy freckles, and three feathery coral-red gills on each side of the head.
+
+![axolotl](axolotl.jpg)
+
+Picture without background: [`front.png`](../characters/axolotl/front.png)
