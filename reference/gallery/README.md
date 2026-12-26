@@ -206,3 +206,11 @@ Singing at the top of his voice, with the mouth wide open and blazing copper-ora
 ![lion](lion.jpg)
 
 Picture without background: [`front.png`](../characters/lion/front.png)
+
+## Elephant
+
+Full of wonder, as if seeing the stars for the first time, with raised eyebrows, rosy cheeks and deep cosmic blue eyes. Bright orange astronaut suit with white arm panels, a silver collar ring and thick white boots.
+
+![elephant](elephant.jpg)
+
+Picture without background: [`front.png`](../characters/elephant/front.png)
