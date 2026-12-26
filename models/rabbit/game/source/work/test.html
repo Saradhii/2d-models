@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;background:transparent}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three'; import {Character} from '/runtime/character.js';
+const q=new URLSearchParams(location.search),W=+q.get('w')||1200,H=+q.get('h')||1200;
+const r=new THREE.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});r.setSize(W,H);r.setClearColor(0,0);document.body.append(r.domElement);
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(20,W/H,.1,50);let c;
+window.cams={front:[4500,.978,681.6,0],back:[4500,.978,693,180],side:[2335,1,662.5,-90]};
+window.drawCam=(v)=>{const [D,s,cy,a]=cams[v],t=a*Math.PI/180;cam.fov=2*Math.atan(600/(s*D))*180/Math.PI;cam.aspect=1;cam.position.set(Math.sin(t)*D/1000,.449,Math.cos(t)*D/1000);cam.lookAt(0,.449,0);cam.setViewOffset(1200,1200,0,600-cy,1200,1200);cam.updateProjectionMatrix()};
+window.look=(yaw,pitch=4,dist=4.2,y=.45,x=0,fov=17)=>{const t=yaw*Math.PI/180,p=pitch*Math.PI/180;cam.clearViewOffset();cam.fov=fov;cam.aspect=W/H;cam.position.set(x+Math.sin(t)*Math.cos(p)*dist,y+Math.sin(p)*dist,Math.cos(t)*Math.cos(p)*dist);cam.lookAt(x,y,0);cam.updateProjectionMatrix()};
+window.still=()=>{c.mixer.stopAllAction();c.object.traverse(o=>{if(o.isBone){o.quaternion.identity();o.position.copy(o.userData.p0);o.scale.set(1,1,1)}});c.weights.fill(0);c.eyeWeights.fill(0);c.object.updateMatrixWorld(true)};
+window.render=(bg)=>{r.setClearColor(bg??0,bg==null?0:1);r.render(scene,cam);return r.info.render.triangles+' triangles, '+r.info.render.calls+' calls'};
+window.load=async(url,o)=>{const {GLTFLoader}=await import('three/addons/loaders/GLTFLoader.js');const g=await new GLTFLoader().loadAsync(url);g.scene.traverse(o=>{if(o.isBone)o.userData.p0=o.position.clone()});if(q.get('plain')){scene.add(g.scene);window.g=g;return}c=window.c=await Character.load(g,o);scene.add(c.object)};
+window.plain=q.get('plain');
+/* go through a movement and stop at a moment */
+window.at=(name,t,mood,extra)=>{c.play(name,{fade:0});c.soft.reset();c.feel(mood??null,1,1e4);c.gaze.free=false;c.lids.next=1e9;const n=Math.max(1,Math.round(t*60));let a=c.info.clips[name];const pre=a.loop?Math.ceil(1.2/a.seconds)*a.seconds:0;for(let i=0;i<Math.round((t+pre)*60);i++)c.update(1/60,cam);c.update(1e-6,cam)};
+window.ready=true;
+</script>

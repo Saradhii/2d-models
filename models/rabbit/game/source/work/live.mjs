@@ -1,0 +1,12 @@
+// node work/live.mjs : speech, gaze, blinking and soft parts as they run in a game, 60 steps a second
+import {open} from '../pipeline/shot.mjs';import fs from 'fs';
+const S=420;const {page,close}=await open(`work/test.html?w=${S}&h=${S}`);await page.waitForFunction('window.ready');await page.evaluate(async()=>{await load('/out/rabbit/rabbit.glb',{fur:'low'});window.sheet=document.createElement('canvas');sheet.width=420*6;sheet.height=420*3});
+const put=(i,j,v)=>page.evaluate((i,j,v)=>{look(...v);render(0xdcdcdc);sheet.getContext('2d').drawImage(document.querySelector('canvas'),i*420,j*420)},i,j,v);
+const run=(s)=>page.evaluate((s)=>{for(let i=0;i<Math.round(s*60);i++)c.update(1/60)},s);
+const F=[0,2,1.3,.60,0,24];
+await run(1);console.log('says for',await page.evaluate(()=>c.say('Hello my friend, wow!')),'s');for(let i=0;i<6;i++){await run(.16);await put(i,0,F)}
+await run(2);await page.evaluate(()=>{window.V=c.gaze;});for(const [i,p] of [[-1.5,.9,1],[1.5,.9,1],[0,2,1],[0,-.3,1],[.4,.6,.8],[0,.6,3]].entries()){await page.evaluate(async(p)=>{const T=await import('three');c.lookAt(new T.Vector3(...p))},p);await run(1.2);await put(i,1,F)}
+await page.evaluate(()=>{c.lookAt(null);c.play('run')});await run(1);await put(0,2,[60,4,3.6,.45,0,20]);await page.evaluate(()=>c.play('idle'));for(const [i,s] of [.08,.12,.15,.25,.5].entries()){await run(s);await put(i+1,2,[60,4,3.6,.45,0,20])}
+// a long, rough test: every movement and mood at random, with uneven picture times. Nothing may become NaN or fly away
+const bad=await page.evaluate(async()=>{const T=await import('three'),m=Object.keys(c.clips),l=Object.keys(c.info.looks),out=[];let far=0,t0=performance.now(),n=0;for(let i=0;i<9000;i++){if(Math.random()<.02)c.play(m[Math.floor(Math.random()*m.length)]);if(Math.random()<.02)c.feel(Math.random()<.3?null:l[Math.floor(Math.random()*l.length)]);if(Math.random()<.005)c.say('Oh, hello there!');if(Math.random()<.01)c.object.rotation.y=Math.random()*6;c.update(Math.random()<.02?.4:1/60+Math.random()*.02);n++;const v=new T.Vector3();for(const b of Object.values(c.bones)){b.getWorldPosition(v);const d=v.length();if(!(d<3))out.push([i,b.name,d,c.nowName]);far=Math.max(far,d)}for(const w of c.weights)if(!(Math.abs(w)<2.5))out.push([i,'weight',w])}return {bad:out.slice(0,5),count:out.length,far,ms:(performance.now()-t0)/n}});console.log(JSON.stringify(bad));
+const d=await page.evaluate(()=>sheet.toDataURL('image/png'));fs.writeFileSync('look/live.png',Buffer.from(d.split(',')[1],'base64'));await close();
