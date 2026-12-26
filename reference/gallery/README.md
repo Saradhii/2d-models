@@ -94,3 +94,11 @@ Blissfully relaxed, with soft brown eyes and a peaceful little smile. Deep teal 
 ![capybara](capybara.jpg)
 
 Picture without background: [`front.png`](../characters/capybara/front.png)
+
+## Cat
+
+Completely unimpressed, with half-lowered eyelids and turquoise eyes. Black ribbed turtleneck sweater and black-and-white checked trousers.
+
+![cat](cat.jpg)
+
+Picture without background: [`front.png`](../characters/cat/front.png)
