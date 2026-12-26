@@ -102,3 +102,11 @@ Completely unimpressed, with half-lowered eyelids and turquoise eyes. Black ribb
 ![cat](cat.jpg)
 
 Picture without background: [`front.png`](../characters/cat/front.png)
+
+## Goat
+
+Grumpy but lovable, with a deep frown and golden eyes. Charcoal herringbone wool overcoat, dark red scarf, a long white beard and tall ridged horns.
+
+![goat](goat.jpg)
+
+Picture without background: [`front.png`](../characters/goat/front.png)
