@@ -7,4 +7,4 @@ sdcpp/build/bin/sd-cli -M dgl --script work/draw.dgl --dgl-arg "prompt=$(cat "$R
   --dgl-arg "reference_paths=[\"$LAB/refs/$ref.png\"]" --dgl-arg "latent_path=$LAB/out/$n.npy" -t "$T" > "work/$n.log" 2>&1 || { echo "DRAW FAILED"; tail -15 "work/$n.log"; exit 1; }
 echo "drawn in $(( $(date +%s)-s ))s"; tr '\r' '\n' < "work/$n.log" | grep 's/it' | tail -1 || true
 sdcpp/build/bin/sd-cli -M dgl --script work/decode.dgl --dgl-arg "latent_path=$LAB/out/$n.npy" --dgl-arg "output_path=$LAB/out/$n.png" -t "$T" > "work/${n}_decode.log" 2>&1 || { echo "DECODE FAILED"; tail -15 "work/${n}_decode.log"; exit 1; }
-cp "out/$n.png" "$R/../raw/$n.png"; echo "PICTURE_DONE $n after $(( $(date +%s)-s ))s"
+mkdir -p "$R/../raw"; cp "out/$n.png" "$R/../raw/$n.png"; echo "PICTURE_DONE $n after $(( $(date +%s)-s ))s"

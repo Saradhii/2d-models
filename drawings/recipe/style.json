@@ -13,5 +13,10 @@
  "lion-trousers": "lion-trousers",
  "lion-trousers2": "lion-trousers",
  "axolotl-head": "axolotl-head",
- "axolotl-head2": "axolotl-head"
+ "axolotl-head2": "axolotl-head",
+ "lion-side": "lion-front",
+ "lion-side2": "lion-front",
+ "lion-back": "lion-front",
+ "lion-three_quarter": "lion-front",
+ "lion-three_quarter2": "lion-front"
 }
