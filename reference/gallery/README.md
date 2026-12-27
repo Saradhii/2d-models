@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, fawn, peacock, turtle, crocodile, lion, walrus. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, fawn, peacock, turtle, chameleon, crocodile, lion, walrus. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -169,9 +169,9 @@ Without background: [`front.png`](../characters/turtle/front.png), [`three_quart
 
 Struck by a wonderful idea, with a delighted smile and turquoise eyes. Cream linen painter's smock with splashes of colour, a magenta beret, and skin that fades from lime green to turquoise and pink, with a spiral tail.
 
-![chameleon](chameleon.jpg)
+![chameleon](chameleon-views.jpg)
 
-Without background: [`front.png`](../characters/chameleon/front.png)
+Without background: [`front.png`](../characters/chameleon/front.png), [`three_quarter.png`](../characters/chameleon/three_quarter.png), [`side.png`](../characters/chameleon/side.png), [`back.png`](../characters/chameleon/back.png)
 
 ## Crocodile
 
