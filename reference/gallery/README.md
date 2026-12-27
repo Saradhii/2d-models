@@ -1,7 +1,7 @@
 # New characters
 
-New characters that join the first five. Only the front view is drawn so far.
-Pictures at 3000 x 3000 pixels: 27 of 28 characters. The rules are in [`new-character/README.md`](../new-character/README.md).
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: lion. The others have the front view so far.
+The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
 
@@ -201,9 +201,9 @@ Without background: [`front.png`](../characters/giraffe/front.png)
 
 Singing at the top of his voice, with the mouth wide open and blazing copper-orange eyes. Glittering violet sequin jacket with silver zips, black shirt, black leather trousers with a silver buckle, and a wild sunset-red mane.
 
-![lion](lion.jpg)
+![lion](lion-views.jpg)
 
-Without background: [`front.png`](../characters/lion/front.png)
+Without background: [`front.png`](../characters/lion/front.png), [`three_quarter.png`](../characters/lion/three_quarter.png), [`side.png`](../characters/lion/side.png), [`back.png`](../characters/lion/back.png)
 
 ## Elephant
 
