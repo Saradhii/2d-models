@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: fawn, turtle, lion. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: tiger, fawn, turtle, lion. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -73,9 +73,9 @@ Without background: [`front.png`](../characters/owl/front.png)
 
 Determined, with lowered brows and vivid green eyes. White cotton karate suit with a black belt, and a long striped tail.
 
-![tiger](tiger.jpg)
+![tiger](tiger-views.jpg)
 
-Without background: [`front.png`](../characters/tiger/front.png)
+Without background: [`front.png`](../characters/tiger/front.png), [`three_quarter.png`](../characters/tiger/three_quarter.png), [`side.png`](../characters/tiger/side.png), [`back.png`](../characters/tiger/back.png)
 
 ## Squirrel
 
