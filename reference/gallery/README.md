@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: fawn, lion. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: fawn, turtle, lion. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -161,9 +161,9 @@ Without background: [`front.png`](../characters/bat/front.png)
 
 Endlessly patient and kind, with a gentle smile and moss-green eyes. Sand-coloured explorer's shirt, rust-red neckerchief and khaki shorts, and a big brown shell with a tiny garden of moss, daisies and red mushrooms.
 
-![turtle](turtle.jpg)
+![turtle](turtle-views.jpg)
 
-Without background: [`front.png`](../characters/turtle/front.png)
+Without background: [`front.png`](../characters/turtle/front.png), [`three_quarter.png`](../characters/turtle/three_quarter.png), [`side.png`](../characters/turtle/side.png), [`back.png`](../characters/turtle/back.png)
 
 ## Chameleon
 
