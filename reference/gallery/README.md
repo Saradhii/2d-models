@@ -142,3 +142,91 @@ Thrilled by speed, with a huge open smile and amber eyes. Shiny tomato-red racin
 ![frog](frog.jpg)
 
 Picture without background: [`front.png`](../characters/frog/front.png)
+
+## Peacock
+
+Glamorous and theatrical, with a proud little smile and emerald eyes. Plum-purple velvet tailcoat with gold stitching and two rows of gold buttons, a cream silk scarf, and a full fan of tail feathers.
+
+![peacock](peacock.jpg)
+
+Picture without background: [`front.png`](../characters/peacock/front.png)
+
+## Bat
+
+Trying very hard to look scary, with fluffy frowning brows, ruby-red eyes and two tiny fangs. Black velvet coat over a dark red waistcoat and a white ruffled shirt, folded wings and huge pink ears.
+
+![bat](bat.jpg)
+
+Picture without background: [`front.png`](../characters/bat/front.png)
+
+## Turtle
+
+Endlessly patient and kind, with a gentle smile and moss-green eyes. Sand-coloured explorer's shirt, rust-red neckerchief and khaki shorts, and a big brown shell with a tiny garden of moss, daisies and red mushrooms.
+
+![turtle](turtle.jpg)
+
+Picture without background: [`front.png`](../characters/turtle/front.png)
+
+## Chameleon
+
+Struck by a wonderful idea, with a delighted smile and turquoise eyes. Cream linen painter's smock with splashes of colour, a magenta beret, and skin that fades from lime green to turquoise and pink, with a spiral tail.
+
+![chameleon](chameleon.jpg)
+
+Picture without background: [`front.png`](../characters/chameleon/front.png)
+
+## Crocodile
+
+Proud of the dish of the day, with a big friendly grin of small round teeth and lime-yellow eyes. White chef's jacket with mint-green buttons, a mint neckerchief and a tall white chef's hat.
+
+![crocodile](crocodile.jpg)
+
+Picture without background: [`front.png`](../characters/crocodile/front.png)
+
+## Mouse
+
+Has just found a clue: one eyebrow raised, a knowing crooked smile and sharp hazel eyes. Checked caramel-brown tweed coat with two big buttons, a matching detective's hat, enormous pink ears and a long pink tail.
+
+![mouse](mouse.jpg)
+
+Picture without background: [`front.png`](../characters/mouse/front.png)
+
+## Giraffe
+
+Daydreaming, with the head up in the clouds: a tiny absent-minded smile and soft lilac-brown eyes. Pale sky-blue shirt printed with small white clouds, and a long knitted scarf in mint, peach and cream with fringes.
+
+![giraffe](giraffe.jpg)
+
+Picture without background: [`front.png`](../characters/giraffe/front.png)
+
+## Lion
+
+Singing at the top of his voice, with the mouth wide open and blazing copper-orange eyes. Glittering violet sequin jacket with silver zips, black shirt, black leather trousers with a silver buckle, and a wild sunset-red mane.
+
+![lion](lion.jpg)
+
+Picture without background: [`front.png`](../characters/lion/front.png)
+
+## Elephant
+
+Full of wonder, as if seeing the stars for the first time, with raised eyebrows, rosy cheeks and deep cosmic blue eyes. Bright orange astronaut suit with white arm panels, a silver collar ring and thick white boots.
+
+![elephant](elephant.jpg)
+
+Picture without background: [`front.png`](../characters/elephant/front.png)
+
+## Walrus
+
+Telling a jolly sea story, with a happy open smile under a cream moustache and stormy sea-blue eyes. Navy captain's coat with gold buttons and gold braid on the sleeves, a cream knitted turtleneck and a white captain's cap.
+
+![walrus](walrus.jpg)
+
+Picture without background: [`front.png`](../characters/walrus/front.png)
+
+## Axolotl
+
+Giddy with excitement about a new invention, with a beaming open smile and electric violet eyes. Shiny silver lab coat with teal buttons, a teal shirt and a yellow bow tie, rosy freckles, and three feathery coral-red gills on each side of the head.
+
+![axolotl](axolotl.jpg)
+
+Picture without background: [`front.png`](../characters/axolotl/front.png)
