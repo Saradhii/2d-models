@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: tiger, fawn, turtle, lion. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: koala, tiger, fawn, turtle, lion. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -57,9 +57,9 @@ Without background: [`front.png`](../characters/otter/front.png)
 
 Sleepy and content, with heavy eyelids and warm brown eyes. Fluffy pink bathrobe with a tied belt and two big pockets.
 
-![koala](koala.jpg)
+![koala](koala-views.jpg)
 
-Without background: [`front.png`](../characters/koala/front.png)
+Without background: [`front.png`](../characters/koala/front.png), [`three_quarter.png`](../characters/koala/three_quarter.png), [`side.png`](../characters/koala/side.png), [`back.png`](../characters/koala/back.png)
 
 ## Owl
 
