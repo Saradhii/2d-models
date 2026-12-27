@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, fawn, peacock, turtle, crocodile, lion. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, fawn, peacock, turtle, crocodile, lion, walrus. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -217,9 +217,9 @@ Without background: [`front.png`](../characters/elephant/front.png)
 
 Telling a jolly sea story, with a happy open smile under a cream moustache and stormy sea-blue eyes. Navy captain's coat with gold buttons and gold braid on the sleeves, a cream knitted turtleneck and a white captain's cap.
 
-![walrus](walrus.jpg)
+![walrus](walrus-views.jpg)
 
-Without background: [`front.png`](../characters/walrus/front.png)
+Without background: [`front.png`](../characters/walrus/front.png), [`three_quarter.png`](../characters/walrus/three_quarter.png), [`side.png`](../characters/walrus/side.png), [`back.png`](../characters/walrus/back.png)
 
 ## Axolotl
 
