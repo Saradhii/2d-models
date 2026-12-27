@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, fawn, turtle, lion. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, fawn, peacock, turtle, lion. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -145,9 +145,9 @@ Without background: [`front.png`](../characters/frog/front.png)
 
 Glamorous and theatrical, with a proud little smile and emerald eyes. Plum-purple velvet tailcoat with gold stitching and two rows of gold buttons, a cream silk scarf, and a full fan of tail feathers.
 
-![peacock](peacock.jpg)
+![peacock](peacock-views.jpg)
 
-Without background: [`front.png`](../characters/peacock/front.png)
+Without background: [`front.png`](../characters/peacock/front.png), [`three_quarter.png`](../characters/peacock/three_quarter.png), [`side.png`](../characters/peacock/side.png), [`back.png`](../characters/peacock/back.png)
 
 ## Bat
 
