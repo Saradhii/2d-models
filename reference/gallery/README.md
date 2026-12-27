@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: lion. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: fawn, lion. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -121,9 +121,9 @@ Without background: [`front.png`](../characters/beaver/front.png)
 
 Gentle and tender, with big dark-brown eyes and long lashes. Peach dress with tiny white flowers, a lace collar and pearl buttons, and a crown of daisies and pink blossoms.
 
-![fawn](fawn.jpg)
+![fawn](fawn-views.jpg)
 
-Without background: [`front.png`](../characters/fawn/front.png)
+Without background: [`front.png`](../characters/fawn/front.png), [`three_quarter.png`](../characters/fawn/three_quarter.png), [`side.png`](../characters/fawn/side.png), [`back.png`](../characters/fawn/back.png)
 
 ## Alpaca
 
