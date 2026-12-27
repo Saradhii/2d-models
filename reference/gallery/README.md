@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, tiger, fawn, turtle, lion. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, fawn, turtle, lion. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -65,9 +65,9 @@ Without background: [`front.png`](../characters/koala/front.png), [`three_quarte
 
 Thoughtful and wise, with amber eyes behind round gold glasses. Mustard tweed waistcoat with leather buttons over a white shirt.
 
-![owl](owl.jpg)
+![owl](owl-views.jpg)
 
-Without background: [`front.png`](../characters/owl/front.png)
+Without background: [`front.png`](../characters/owl/front.png), [`three_quarter.png`](../characters/owl/three_quarter.png), [`side.png`](../characters/owl/side.png), [`back.png`](../characters/owl/back.png)
 
 ## Tiger
 
