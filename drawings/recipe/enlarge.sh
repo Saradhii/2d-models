@@ -4,6 +4,6 @@ set -euo pipefail
 R=$(cd "$(dirname "$0")" && pwd); REPO=$(cd "$R/../.." && pwd); LAB=${LAB:-$HOME/lab}; mkdir -p "$REPO/drawings/big"; export OMP_NUM_THREADS=$(nproc)
 for q in "$@"; do n=${q%%/*}; v=${q#*/}; [ "$v" = "$q" ] && v=front; o=drawings/big/$n-$v.png
   [ -s "$REPO/$o" ] && { echo "already there: $o"; continue; }
-  i="$REPO/drawings/small/$n-$v.png"; [ -s "$i" ] || i="$i"
+  i="$REPO/drawings/small/$n-$v.png"; [ -s "$i" ] || i="$REPO/reference/characters/$n/$v.png"
   "$LAB/venv/bin/python" "$R/enlarge.py" "$LAB/models/RealESRGAN_x4plus.pth" "$i" "$LAB/out/big.png"
   cp "$LAB/out/big.png" "$REPO/$o"; "$R/hand_over.sh" "$n-$v" "$o"; done; echo "ALL_ENLARGED $*"
