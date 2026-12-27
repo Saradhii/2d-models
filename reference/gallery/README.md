@@ -1,7 +1,7 @@
 # New characters
 
 New characters that join the first five. Only the front view is drawn so far.
-The side, back and other drawings still have to be made. The rules are in [`new-character/README.md`](../new-character/README.md).
+Pictures at 3000 x 3000 pixels: 27 of 28 characters. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
 
@@ -9,11 +9,9 @@ The side, back and other drawings still have to be made. The rules are in [`new-
 
 Curious and amazed. Sky-blue denim dungarees over a cream knitted sweater, with a big ringed tail.
 
-The picture is 942 pixels tall, below the 2000 asked for in the guide for new characters.
-
 ![red-panda](red-panda.jpg)
 
-Picture without background: [`front.png`](../characters/red-panda/front.png)
+Without background: [`front.png`](../characters/red-panda/front.png)
 
 ## Hedgehog
 
@@ -21,7 +19,7 @@ Shy and sweet, with blushing cheeks. Cherry-red wool duffle coat with two rope t
 
 ![hedgehog](hedgehog.jpg)
 
-Picture without background: [`front.png`](../characters/hedgehog/front.png)
+Without background: [`front.png`](../characters/hedgehog/front.png)
 
 ## Polar bear
 
@@ -29,7 +27,7 @@ Brave and confident, with ice-blue eyes. Royal-blue quilted puffer jacket with s
 
 ![polar-bear](polar-bear.jpg)
 
-Picture without background: [`front.png`](../characters/polar-bear/front.png)
+Without background: [`front.png`](../characters/polar-bear/front.png)
 
 ## Penguin
 
@@ -37,7 +35,7 @@ Very proud, with a small closed-beak smile. Burgundy velvet waistcoat with gold 
 
 ![penguin](penguin.jpg)
 
-Picture without background: [`front.png`](../characters/penguin/front.png)
+Without background: [`front.png`](../characters/penguin/front.png)
 
 ## Raccoon
 
@@ -45,7 +43,7 @@ Mischievous, with a sly little smile and golden-green eyes. Turquoise zip hoodie
 
 ![raccoon](raccoon.jpg)
 
-Picture without background: [`front.png`](../characters/raccoon/front.png)
+Without background: [`front.png`](../characters/raccoon/front.png)
 
 ## Otter
 
@@ -53,7 +51,7 @@ Playful, with a big laughing smile. Coral-orange life vest with a black buckle, 
 
 ![otter](otter.jpg)
 
-Picture without background: [`front.png`](../characters/otter/front.png)
+Without background: [`front.png`](../characters/otter/front.png)
 
 ## Koala
 
@@ -61,7 +59,7 @@ Sleepy and content, with heavy eyelids and warm brown eyes. Fluffy pink bathrobe
 
 ![koala](koala.jpg)
 
-Picture without background: [`front.png`](../characters/koala/front.png)
+Without background: [`front.png`](../characters/koala/front.png)
 
 ## Owl
 
@@ -69,7 +67,7 @@ Thoughtful and wise, with amber eyes behind round gold glasses. Mustard tweed wa
 
 ![owl](owl.jpg)
 
-Picture without background: [`front.png`](../characters/owl/front.png)
+Without background: [`front.png`](../characters/owl/front.png)
 
 ## Tiger
 
@@ -77,7 +75,7 @@ Determined, with lowered brows and vivid green eyes. White cotton karate suit wi
 
 ![tiger](tiger.jpg)
 
-Picture without background: [`front.png`](../characters/tiger/front.png)
+Without background: [`front.png`](../characters/tiger/front.png)
 
 ## Squirrel
 
@@ -85,7 +83,7 @@ Super excited, with a big open smile, two front teeth and bright green eyes. Ras
 
 ![squirrel](squirrel.jpg)
 
-Picture without background: [`front.png`](../characters/squirrel/front.png)
+Without background: [`front.png`](../characters/squirrel/front.png)
 
 ## Capybara
 
@@ -93,7 +91,7 @@ Blissfully relaxed, with soft brown eyes and a peaceful little smile. Deep teal 
 
 ![capybara](capybara.jpg)
 
-Picture without background: [`front.png`](../characters/capybara/front.png)
+Without background: [`front.png`](../characters/capybara/front.png)
 
 ## Cat
 
@@ -101,7 +99,7 @@ Completely unimpressed, with half-lowered eyelids and turquoise eyes. Black ribb
 
 ![cat](cat.jpg)
 
-Picture without background: [`front.png`](../characters/cat/front.png)
+Without background: [`front.png`](../characters/cat/front.png)
 
 ## Goat
 
@@ -109,7 +107,7 @@ Grumpy but lovable, with a deep frown and golden eyes. Charcoal herringbone wool
 
 ![goat](goat.jpg)
 
-Picture without background: [`front.png`](../characters/goat/front.png)
+Without background: [`front.png`](../characters/goat/front.png)
 
 ## Beaver
 
@@ -117,7 +115,7 @@ Hard-working and friendly, with honey-brown eyes and two big front teeth. Canvas
 
 ![beaver](beaver.jpg)
 
-Picture without background: [`front.png`](../characters/beaver/front.png)
+Without background: [`front.png`](../characters/beaver/front.png)
 
 ## Fawn
 
@@ -125,7 +123,7 @@ Gentle and tender, with big dark-brown eyes and long lashes. Peach dress with ti
 
 ![fawn](fawn.jpg)
 
-Picture without background: [`front.png`](../characters/fawn/front.png)
+Without background: [`front.png`](../characters/fawn/front.png)
 
 ## Alpaca
 
@@ -133,7 +131,7 @@ Giggling, with rosy cheeks and violet eyes. Knitted rainbow poncho with white fr
 
 ![alpaca](alpaca.jpg)
 
-Picture without background: [`front.png`](../characters/alpaca/front.png)
+Without background: [`front.png`](../characters/alpaca/front.png)
 
 ## Frog
 
@@ -141,7 +139,7 @@ Thrilled by speed, with a huge open smile and amber eyes. Shiny tomato-red racin
 
 ![frog](frog.jpg)
 
-Picture without background: [`front.png`](../characters/frog/front.png)
+Without background: [`front.png`](../characters/frog/front.png)
 
 ## Peacock
 
@@ -149,7 +147,7 @@ Glamorous and theatrical, with a proud little smile and emerald eyes. Plum-purpl
 
 ![peacock](peacock.jpg)
 
-Picture without background: [`front.png`](../characters/peacock/front.png)
+Without background: [`front.png`](../characters/peacock/front.png)
 
 ## Bat
 
@@ -157,7 +155,7 @@ Trying very hard to look scary, with fluffy frowning brows, ruby-red eyes and tw
 
 ![bat](bat.jpg)
 
-Picture without background: [`front.png`](../characters/bat/front.png)
+Without background: [`front.png`](../characters/bat/front.png)
 
 ## Turtle
 
@@ -165,7 +163,7 @@ Endlessly patient and kind, with a gentle smile and moss-green eyes. Sand-colour
 
 ![turtle](turtle.jpg)
 
-Picture without background: [`front.png`](../characters/turtle/front.png)
+Without background: [`front.png`](../characters/turtle/front.png)
 
 ## Chameleon
 
@@ -173,7 +171,7 @@ Struck by a wonderful idea, with a delighted smile and turquoise eyes. Cream lin
 
 ![chameleon](chameleon.jpg)
 
-Picture without background: [`front.png`](../characters/chameleon/front.png)
+Without background: [`front.png`](../characters/chameleon/front.png)
 
 ## Crocodile
 
@@ -181,7 +179,7 @@ Proud of the dish of the day, with a big friendly grin of small round teeth and 
 
 ![crocodile](crocodile.jpg)
 
-Picture without background: [`front.png`](../characters/crocodile/front.png)
+Without background: [`front.png`](../characters/crocodile/front.png)
 
 ## Mouse
 
@@ -189,7 +187,7 @@ Has just found a clue: one eyebrow raised, a knowing crooked smile and sharp haz
 
 ![mouse](mouse.jpg)
 
-Picture without background: [`front.png`](../characters/mouse/front.png)
+Without background: [`front.png`](../characters/mouse/front.png)
 
 ## Giraffe
 
@@ -197,7 +195,7 @@ Daydreaming, with the head up in the clouds: a tiny absent-minded smile and soft
 
 ![giraffe](giraffe.jpg)
 
-Picture without background: [`front.png`](../characters/giraffe/front.png)
+Without background: [`front.png`](../characters/giraffe/front.png)
 
 ## Lion
 
@@ -205,7 +203,7 @@ Singing at the top of his voice, with the mouth wide open and blazing copper-ora
 
 ![lion](lion.jpg)
 
-Picture without background: [`front.png`](../characters/lion/front.png)
+Without background: [`front.png`](../characters/lion/front.png)
 
 ## Elephant
 
@@ -213,7 +211,7 @@ Full of wonder, as if seeing the stars for the first time, with raised eyebrows,
 
 ![elephant](elephant.jpg)
 
-Picture without background: [`front.png`](../characters/elephant/front.png)
+Without background: [`front.png`](../characters/elephant/front.png)
 
 ## Walrus
 
@@ -221,7 +219,7 @@ Telling a jolly sea story, with a happy open smile under a cream moustache and s
 
 ![walrus](walrus.jpg)
 
-Picture without background: [`front.png`](../characters/walrus/front.png)
+Without background: [`front.png`](../characters/walrus/front.png)
 
 ## Axolotl
 
@@ -229,4 +227,4 @@ Giddy with excitement about a new invention, with a beaming open smile and elect
 
 ![axolotl](axolotl.jpg)
 
-Picture without background: [`front.png`](../characters/axolotl/front.png)
+Without background: [`front.png`](../characters/axolotl/front.png)
