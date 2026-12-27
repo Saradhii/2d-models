@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, fawn, peacock, turtle, lion. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, fawn, peacock, turtle, crocodile, lion. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -177,9 +177,9 @@ Without background: [`front.png`](../characters/chameleon/front.png)
 
 Proud of the dish of the day, with a big friendly grin of small round teeth and lime-yellow eyes. White chef's jacket with mint-green buttons, a mint neckerchief and a tall white chef's hat.
 
-![crocodile](crocodile.jpg)
+![crocodile](crocodile-views.jpg)
 
-Without background: [`front.png`](../characters/crocodile/front.png)
+Without background: [`front.png`](../characters/crocodile/front.png), [`three_quarter.png`](../characters/crocodile/three_quarter.png), [`side.png`](../characters/crocodile/side.png), [`back.png`](../characters/crocodile/back.png)
 
 ## Mouse
 
