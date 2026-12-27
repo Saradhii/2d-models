@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: koala, tiger, fawn, turtle, lion. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: polar bear, koala, tiger, fawn, turtle, lion. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -25,9 +25,9 @@ Without background: [`front.png`](../characters/hedgehog/front.png)
 
 Brave and confident, with ice-blue eyes. Royal-blue quilted puffer jacket with silver zips.
 
-![polar-bear](polar-bear.jpg)
+![polar-bear](polar-bear-views.jpg)
 
-Without background: [`front.png`](../characters/polar-bear/front.png)
+Without background: [`front.png`](../characters/polar-bear/front.png), [`three_quarter.png`](../characters/polar-bear/three_quarter.png), [`side.png`](../characters/polar-bear/side.png), [`back.png`](../characters/polar-bear/back.png)
 
 ## Penguin
 
