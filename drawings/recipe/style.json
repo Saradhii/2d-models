@@ -110,5 +110,7 @@
  "axolotl-three_quarter": "axolotl-front",
  "hedgehog-side2": "hedgehog-front",
  "cat-back2": "cat-front",
- "cat-back3": "cat-front"
+ "cat-back3": "cat-front",
+ "cat-back4": "cat-notail",
+ "cat-back5": "cat-notail"
 }
