@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, penguin, koala, owl, tiger, squirrel, capybara, goat, beaver, fawn, alpaca, frog, peacock, bat, turtle, chameleon, crocodile, mouse, giraffe, lion, elephant, walrus. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, penguin, raccoon, koala, owl, tiger, squirrel, capybara, goat, beaver, fawn, alpaca, frog, peacock, bat, turtle, chameleon, crocodile, mouse, giraffe, lion, elephant, walrus. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -41,9 +41,9 @@ Without background: [`front.png`](../characters/penguin/front.png), [`three_quar
 
 Mischievous, with a sly little smile and golden-green eyes. Turquoise zip hoodie, beige shorts and a big ringed tail.
 
-![raccoon](raccoon.jpg)
+![raccoon](raccoon-views.jpg)
 
-Without background: [`front.png`](../characters/raccoon/front.png)
+Without background: [`front.png`](../characters/raccoon/front.png), [`three_quarter.png`](../characters/raccoon/three_quarter.png), [`side.png`](../characters/raccoon/side.png), [`back.png`](../characters/raccoon/back.png)
 
 ## Otter
 
