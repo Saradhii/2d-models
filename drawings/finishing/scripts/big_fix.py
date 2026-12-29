@@ -1,0 +1,37 @@
+"""big_fix.py NAME-VIEW [erase "x,y x,y ..."]... [close x0,y0,x1,y1[,size]]... : last repairs on the 3000-pixel picture in cloud_in/big (pixels of the large picture).
+erase: polygon becomes see-through, smooth edge.  close: thin see-through cracks (up to about `size` = 9 pixels wide) inside the box are filled with the colours next to them.   holes 10 / inner 100: the usual two steps for every large picture."""
+import sys, numpy as np, cv2
+from PIL import Image
+p = f"/home/ubuntu/projects/2d-models-lab/cloud_in/big/{sys.argv[1]}.png"; im = np.asarray(Image.open(p).convert("RGBA")).astype(np.float32).copy(); A = sys.argv[2:]
+for what, g in zip(A[::2], A[1::2]):
+    if what == "erase":
+        P = np.array([[float(z) for z in w.split(",")] for w in g.split()]); x0, y0 = np.floor(P.min(0)).astype(int) - 6; x1, y1 = np.ceil(P.max(0)).astype(int) + 6; m = np.zeros(((y1 - y0) * 4, (x1 - x0) * 4), np.uint8); cv2.fillPoly(m, [((P - [x0, y0]) * 4).round().astype(np.int32)], 255)
+        m = cv2.resize(cv2.GaussianBlur(m, (0, 0), 3), (x1 - x0, y1 - y0), interpolation=cv2.INTER_AREA).astype(np.float32) / 255; im[y0:y1, x0:x1, 3] *= 1 - m; print("erased", int((m > .5).sum()))
+    elif what == "holes":                                                                      # all enclosed thin holes and cracks up to `size` pixels wide, in the whole picture
+        s = float(g); a = im[..., 3]; h = (a < 200).astype(np.uint8); N, lab, st, _ = cv2.connectedComponentsWithStats(h, connectivity=4); D = cv2.distanceTransform(h, cv2.DIST_L2, 5); mx = np.zeros(N); np.maximum.at(mx, lab.ravel(), D.ravel()); out = lab[0, 0]; pick = [i for i in range(1, N) if i != out and mx[i] <= s / 2 and st[i, 4] > 2]
+        big = [(int(st[i, 4]), f"x{st[i,0]}-{st[i,0]+st[i,2]} y{st[i,1]}-{st[i,1]+st[i,3]}") for i in range(1, N) if i != out and mx[i] > s / 2]; f = np.isin(lab, pick).astype(np.uint8); f = cv2.dilate(f, np.ones((3, 3), np.uint8)) * (a < 254); full = (cv2.erode((a > 250).astype(np.uint8), np.ones((3, 3), np.uint8)) > 0).astype(np.float32); col = np.zeros_like(im[..., :3]); done = np.zeros(a.shape, np.float32)
+        for q in (2, 4, 8): w = cv2.GaussianBlur(full, (0, 0), q); v = cv2.GaussianBlur(im[..., :3] * full[..., None], (0, 0), q) / np.maximum(w, 1e-4)[..., None]; k = np.clip(w / .05, 0, 1) * (1 - done); col += v * k[..., None]; done += k
+        m = (f > 0).astype(np.float32); im[..., :3] = im[..., :3] * (1 - m[..., None]) + col / np.maximum(done, 1e-3)[..., None] * m[..., None]; im[..., 3] = np.maximum(a, 255 * m); print("holes closed:", len(pick), sorted([(int(st[i, 4]), f"x{st[i,0]}-{st[i,0]+st[i,2]} y{st[i,1]}-{st[i,1]+st[i,3]}") for i in pick], reverse=True)[:6], "| left open:", sorted(big, reverse=True)[:8])
+    elif what == "rims":                                                                       # finds double outlines by itself (see rims.py) and trims only those places; `size` = shortest line, e.g. 40
+        K = lambda q: cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (q, q)); total = 0; spots = []
+        for turn in range(3):
+            a = im[..., 3]; on = (a > 200).astype(np.uint8); body = cv2.morphologyEx(on, cv2.MORPH_OPEN, K(13)); thin = cv2.morphologyEx(on & (1 - cv2.dilate(body, K(5))) & cv2.dilate(body, K(33)), cv2.MORPH_CLOSE, K(5)); N, lab, st, _ = cv2.connectedComponentsWithStats(thin, connectivity=8); hit = np.zeros(a.shape, np.uint8)
+            for i in range(1, N):
+                x, y, w, h, n = st[i]; L = float(np.hypot(w, h))
+                if L < float(g) or n > L * 9: continue
+                q = lab[y:y + h, x:x + w] == i; ys, xs = np.where(q); d = cv2.distanceTransform(1 - body[max(0, y - 40):y + h + 40, max(0, x - 40):x + w + 40], cv2.DIST_L2, 5)[ys + min(y, 40), xs + min(x, 40)]
+                if d.std() < 3.2: hit[y:y + h, x:x + w] |= q.astype(np.uint8); spots.append((int(L), int(x), int(y)))
+            if not hit.any(): break
+            N, lab, st, _ = cv2.connectedComponentsWithStats(body); keep = np.isin(lab, [i for i in range(1, N) if st[i, 4] > 400]).astype(np.float32); soft = np.clip((cv2.GaussianBlur(keep, (0, 0), 2.2) - .28) / .44, 0, 1); w = cv2.GaussianBlur(cv2.dilate(hit, K(31)).astype(np.float32), (0, 0), 4); new = np.minimum(a, 255 * soft); total += int(((a - new) * w > 128).sum()); im[..., 3] = a * (1 - w) + new * w
+        print("rims trimmed:", total, "pixels", sorted(spots, reverse=True)[:8])
+    elif what == "trim":                                                                       # x0,y0,x1,y1[,size]: thin lines and rims standing off the body inside the box (thinner than about `size` = 13 pixels) go away, the body's edge stays smooth
+        b = [int(z) for z in g.split(",")]; x0, y0, x1, y1 = b[:4]; s = b[4] if len(b) > 4 else 13; E = 40; Y0, Y1, X0, X1 = max(0, y0 - E), y1 + E, max(0, x0 - E), x1 + E; a = im[Y0:Y1, X0:X1, 3]; o = cv2.morphologyEx((a > 200).astype(np.uint8), cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (s, s)))
+        N, lab, st, _ = cv2.connectedComponentsWithStats(o); o = np.isin(lab, [i for i in range(1, N) if st[i, 4] >= max(2500, .02 * st[1:, 4].max())]).astype(np.uint8); soft = np.clip((cv2.GaussianBlur(o.astype(np.float32), (0, 0), 2.2) - .28) / .44, 0, 1); w = np.zeros(a.shape, np.float32); w[y0 - Y0:y1 - Y0, x0 - X0:x1 - X0] = 1; w = cv2.GaussianBlur(w, (0, 0), 5); new = np.minimum(a, 255 * soft); print("trimmed", int(((a - new) * w > 128).sum())); im[Y0:Y1, X0:X1, 3] = a * (1 - w) + new * w
+    elif what == "inner":                                                                      # half see-through lines just inside the outline (weakest alpha at least `size`, e.g. 100) become solid
+        a = im[..., 3]; K = lambda r: cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1)); c = cv2.erode(cv2.morphologyEx((a > 128).astype(np.uint8), cv2.MORPH_CLOSE, K(5)), K(3)); h = ((c > 0) & (a < 253)).astype(np.uint8); N, lab, st, _ = cv2.connectedComponentsWithStats(h, connectivity=8); lo = np.full(N, 255.); np.minimum.at(lo, lab.ravel(), a.ravel()); pick = lo >= float(g); pick[0] = False; m = pick[lab]; im[..., 3] = np.where(m, 255, a); print("made solid:", int(m.sum()), "pixels in", int(pick.sum()), "places; left:", int((h > 0).sum() - m.sum()))
+    else:
+        b = [int(z) for z in g.split(",")]; x0, y0, x1, y1 = b[:4]; s = b[4] if len(b) > 4 else 9; r = im[y0:y1, x0:x1]; a = r[..., 3]; o = (a > 200).astype(np.uint8); c = cv2.morphologyEx(o, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (s, s))); full = cv2.erode((a > 250).astype(np.uint8), np.ones((3, 3), np.uint8)).astype(np.float32)
+        f = cv2.dilate(((c > 0) & (a < 250)).astype(np.uint8), np.ones((3, 3), np.uint8)) * (c > 0); f = f & (cv2.erode(c, np.ones((3, 3), np.uint8)) > 0); col = np.zeros_like(r[..., :3]); done = np.zeros(a.shape, np.float32)
+        for q in (2, 4, 8): w = cv2.GaussianBlur(full, (0, 0), q); v = cv2.GaussianBlur(r[..., :3] * full[..., None], (0, 0), q) / np.maximum(w, 1e-4)[..., None]; k = np.clip(w / .05, 0, 1) * (1 - done); col += v * k[..., None]; done += k
+        m = np.clip(cv2.GaussianBlur(f.astype(np.float32), (0, 0), .8) * 1.5, 0, 1) * (c > 0); r[..., :3] = r[..., :3] * (1 - m[..., None]) + col / np.maximum(done, 1e-3)[..., None] * m[..., None]; r[..., 3] = np.maximum(a, 255 * m); print("closed", int(f.sum()))
+Image.fromarray(im.round().clip(0, 255).astype(np.uint8)).save(p + ".tmp.png"); __import__("os").replace(p + ".tmp.png", p)
