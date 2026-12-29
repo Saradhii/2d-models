@@ -245,6 +245,12 @@ Without background: [`front.png`](../characters/rabbit/front.png), [`three_quart
 
 Without background: [`front.png`](../characters/dog/front.png), [`three_quarter.png`](../characters/dog/three_quarter.png), [`side.png`](../characters/dog/side.png), [`back.png`](../characters/dog/back.png), [`large/`](../characters/dog/large)
 
+## Fox
+
+![fox](fox-views.jpg)
+
+Without background: [`front.png`](../characters/fox/front.png), [`three_quarter.png`](../characters/fox/three_quarter.png), [`side.png`](../characters/fox/side.png), [`back.png`](../characters/fox/back.png), [`large/`](../characters/fox/large)
+
 ## Bison
 
 ![bison](bison-views.jpg)
