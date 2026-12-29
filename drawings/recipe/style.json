@@ -108,5 +108,7 @@
  "axolotl-side": "axolotl-front",
  "axolotl-back": "axolotl-front",
  "axolotl-three_quarter": "axolotl-front",
- "hedgehog-side2": "hedgehog-front"
+ "hedgehog-side2": "hedgehog-front",
+ "cat-back2": "cat-front",
+ "cat-back3": "cat-front"
 }
