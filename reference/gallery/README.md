@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, beaver, fawn, alpaca, peacock, bat, turtle, chameleon, crocodile, mouse, giraffe, lion, elephant, walrus. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, goat, beaver, fawn, alpaca, peacock, bat, turtle, chameleon, crocodile, mouse, giraffe, lion, elephant, walrus. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -105,9 +105,9 @@ Without background: [`front.png`](../characters/cat/front.png)
 
 Grumpy but lovable, with a deep frown and golden eyes. Charcoal herringbone wool overcoat, dark red scarf, a long white beard and tall ridged horns.
 
-![goat](goat.jpg)
+![goat](goat-views.jpg)
 
-Without background: [`front.png`](../characters/goat/front.png)
+Without background: [`front.png`](../characters/goat/front.png), [`three_quarter.png`](../characters/goat/three_quarter.png), [`side.png`](../characters/goat/side.png), [`back.png`](../characters/goat/back.png)
 
 ## Beaver
 
