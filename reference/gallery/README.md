@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, beaver, fawn, alpaca, peacock, turtle, chameleon, crocodile, mouse, giraffe, lion, elephant, walrus. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, beaver, fawn, alpaca, peacock, bat, turtle, chameleon, crocodile, mouse, giraffe, lion, elephant, walrus. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -153,9 +153,9 @@ Without background: [`front.png`](../characters/peacock/front.png), [`three_quar
 
 Trying very hard to look scary, with fluffy frowning brows, ruby-red eyes and two tiny fangs. Black velvet coat over a dark red waistcoat and a white ruffled shirt, folded wings and huge pink ears.
 
-![bat](bat.jpg)
+![bat](bat-views.jpg)
 
-Without background: [`front.png`](../characters/bat/front.png)
+Without background: [`front.png`](../characters/bat/front.png), [`three_quarter.png`](../characters/bat/three_quarter.png), [`side.png`](../characters/bat/side.png), [`back.png`](../characters/bat/back.png)
 
 ## Turtle
 
