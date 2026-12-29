@@ -112,5 +112,10 @@
  "cat-back2": "cat-front",
  "cat-back3": "cat-front",
  "cat-back4": "cat-notail",
- "cat-back5": "cat-notail"
+ "cat-back5": "cat-notail",
+ "rabbit-three_quarter": "rabbit-front",
+ "dog-three_quarter": "dog-front",
+ "fox-three_quarter": "fox-front",
+ "bison-three_quarter": "bison-front",
+ "sloth-three_quarter": "sloth-front"
 }
