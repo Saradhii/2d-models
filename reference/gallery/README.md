@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, fawn, peacock, turtle, chameleon, crocodile, mouse, lion, walrus. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, fawn, peacock, turtle, chameleon, crocodile, mouse, giraffe, lion, walrus. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -193,9 +193,9 @@ Without background: [`front.png`](../characters/mouse/front.png), [`three_quarte
 
 Daydreaming, with the head up in the clouds: a tiny absent-minded smile and soft lilac-brown eyes. Pale sky-blue shirt printed with small white clouds, and a long knitted scarf in mint, peach and cream with fringes.
 
-![giraffe](giraffe.jpg)
+![giraffe](giraffe-views.jpg)
 
-Without background: [`front.png`](../characters/giraffe/front.png)
+Without background: [`front.png`](../characters/giraffe/front.png), [`three_quarter.png`](../characters/giraffe/three_quarter.png), [`side.png`](../characters/giraffe/side.png), [`back.png`](../characters/giraffe/back.png)
 
 ## Lion
 
