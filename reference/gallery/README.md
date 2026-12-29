@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, fawn, peacock, turtle, chameleon, crocodile, mouse, giraffe, lion, elephant, walrus. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, fawn, alpaca, peacock, turtle, chameleon, crocodile, mouse, giraffe, lion, elephant, walrus. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -129,9 +129,9 @@ Without background: [`front.png`](../characters/fawn/front.png), [`three_quarter
 
 Giggling, with rosy cheeks and violet eyes. Knitted rainbow poncho with white fringes, curly cream wool and colourful tassels hanging from the ears.
 
-![alpaca](alpaca.jpg)
+![alpaca](alpaca-views.jpg)
 
-Without background: [`front.png`](../characters/alpaca/front.png)
+Without background: [`front.png`](../characters/alpaca/front.png), [`three_quarter.png`](../characters/alpaca/three_quarter.png), [`side.png`](../characters/alpaca/side.png), [`back.png`](../characters/alpaca/back.png)
 
 ## Frog
 
