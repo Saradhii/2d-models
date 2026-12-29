@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, fawn, peacock, turtle, chameleon, crocodile, mouse, giraffe, lion, walrus. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, fawn, peacock, turtle, chameleon, crocodile, mouse, giraffe, lion, elephant, walrus. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -209,9 +209,9 @@ Without background: [`front.png`](../characters/lion/front.png), [`three_quarter
 
 Full of wonder, as if seeing the stars for the first time, with raised eyebrows, rosy cheeks and deep cosmic blue eyes. Bright orange astronaut suit with white arm panels, a silver collar ring and thick white boots.
 
-![elephant](elephant.jpg)
+![elephant](elephant-views.jpg)
 
-Without background: [`front.png`](../characters/elephant/front.png)
+Without background: [`front.png`](../characters/elephant/front.png), [`three_quarter.png`](../characters/elephant/three_quarter.png), [`side.png`](../characters/elephant/side.png), [`back.png`](../characters/elephant/back.png)
 
 ## Walrus
 
