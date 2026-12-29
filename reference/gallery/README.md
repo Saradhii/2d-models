@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, penguin, raccoon, koala, owl, tiger, squirrel, capybara, goat, beaver, fawn, alpaca, frog, peacock, bat, turtle, chameleon, crocodile, mouse, giraffe, lion, elephant, walrus. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, hedgehog, polar bear, penguin, raccoon, koala, owl, tiger, squirrel, capybara, goat, beaver, fawn, alpaca, frog, peacock, bat, turtle, chameleon, crocodile, mouse, giraffe, lion, elephant, walrus. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -17,9 +17,9 @@ Without background: [`front.png`](../characters/red-panda/front.png), [`three_qu
 
 Shy and sweet, with blushing cheeks. Cherry-red wool duffle coat with two rope toggles, and a crown of cream-tipped spines.
 
-![hedgehog](hedgehog.jpg)
+![hedgehog](hedgehog-views.jpg)
 
-Without background: [`front.png`](../characters/hedgehog/front.png)
+Without background: [`front.png`](../characters/hedgehog/front.png), [`three_quarter.png`](../characters/hedgehog/three_quarter.png), [`side.png`](../characters/hedgehog/side.png), [`back.png`](../characters/hedgehog/back.png)
 
 ## Polar bear
 
