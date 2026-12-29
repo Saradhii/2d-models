@@ -4,11 +4,11 @@ These cannot be worked out from the drawings we have. Someone has to draw them. 
 
 Most important first:
 
-1. **Three-quarter view.** Without it, the depth of the face is a guess. Ready for sloth; still missing: rabbit, dog, fox, bison.
+1. **Three-quarter view.** Without it, the depth of the face is a guess. Ready for bison, sloth; still missing: rabbit, dog, fox.
 2. **Faces for the game.** Normal, eyes closed, happy, sad, surprised, talking.
 3. **Close-ups** of eyes, mouth, one hand and one foot, with real extra detail.
 4. **Hidden parts.** Inside of the mouth, soles of the feet, body without coat or bag.
-5. **Larger front, side and back,** at 3000 x 3000. Ready for sloth in `large/`, enlarged by a computer from the 1200 x 1200 pictures; still missing: rabbit, dog, fox, bison.
+5. **Larger front, side and back,** at 3000 x 3000. Ready for bison, sloth in `large/`, enlarged by a computer from the 1200 x 1200 pictures; still missing: rabbit, dog, fox.
 
 ## What to watch for on each one
 

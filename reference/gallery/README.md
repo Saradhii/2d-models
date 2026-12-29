@@ -233,6 +233,12 @@ Without background: [`front.png`](../characters/axolotl/front.png), [`three_quar
 
 The original characters, now also with a three-quarter view. The 1200 x 1200 pictures are the reference for the measurements; `large/` has the same views at 3000 x 3000.
 
+## Bison
+
+![bison](bison-views.jpg)
+
+Without background: [`front.png`](../characters/bison/front.png), [`three_quarter.png`](../characters/bison/three_quarter.png), [`side.png`](../characters/bison/side.png), [`back.png`](../characters/bison/back.png), [`large/`](../characters/bison/large)
+
 ## Sloth
 
 ![sloth](sloth-views.jpg)
