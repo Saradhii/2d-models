@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, capybara, goat, beaver, fawn, alpaca, frog, peacock, bat, turtle, chameleon, crocodile, mouse, giraffe, lion, elephant, walrus. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, penguin, koala, owl, tiger, capybara, goat, beaver, fawn, alpaca, frog, peacock, bat, turtle, chameleon, crocodile, mouse, giraffe, lion, elephant, walrus. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -33,9 +33,9 @@ Without background: [`front.png`](../characters/polar-bear/front.png), [`three_q
 
 Very proud, with a small closed-beak smile. Burgundy velvet waistcoat with gold buttons and a matching bow tie.
 
-![penguin](penguin.jpg)
+![penguin](penguin-views.jpg)
 
-Without background: [`front.png`](../characters/penguin/front.png)
+Without background: [`front.png`](../characters/penguin/front.png), [`three_quarter.png`](../characters/penguin/three_quarter.png), [`side.png`](../characters/penguin/side.png), [`back.png`](../characters/penguin/back.png)
 
 ## Raccoon
 
