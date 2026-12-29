@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, fawn, alpaca, peacock, turtle, chameleon, crocodile, mouse, giraffe, lion, elephant, walrus. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, beaver, fawn, alpaca, peacock, turtle, chameleon, crocodile, mouse, giraffe, lion, elephant, walrus. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -113,9 +113,9 @@ Without background: [`front.png`](../characters/goat/front.png)
 
 Hard-working and friendly, with honey-brown eyes and two big front teeth. Canvas work apron with leather straps and brass rivets over a red gingham shirt, a green knitted hat, and a wide scaly tail.
 
-![beaver](beaver.jpg)
+![beaver](beaver-views.jpg)
 
-Without background: [`front.png`](../characters/beaver/front.png)
+Without background: [`front.png`](../characters/beaver/front.png), [`three_quarter.png`](../characters/beaver/three_quarter.png), [`side.png`](../characters/beaver/side.png), [`back.png`](../characters/beaver/back.png)
 
 ## Fawn
 
