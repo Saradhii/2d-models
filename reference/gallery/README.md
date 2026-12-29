@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, penguin, koala, owl, tiger, capybara, goat, beaver, fawn, alpaca, frog, peacock, bat, turtle, chameleon, crocodile, mouse, giraffe, lion, elephant, walrus. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, penguin, koala, owl, tiger, squirrel, capybara, goat, beaver, fawn, alpaca, frog, peacock, bat, turtle, chameleon, crocodile, mouse, giraffe, lion, elephant, walrus. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -81,9 +81,9 @@ Without background: [`front.png`](../characters/tiger/front.png), [`three_quarte
 
 Super excited, with a big open smile, two front teeth and bright green eyes. Raspberry corduroy pinafore dress with a heart pocket over a white blouse, and a huge fluffy tail.
 
-![squirrel](squirrel.jpg)
+![squirrel](squirrel-views.jpg)
 
-Without background: [`front.png`](../characters/squirrel/front.png)
+Without background: [`front.png`](../characters/squirrel/front.png), [`three_quarter.png`](../characters/squirrel/three_quarter.png), [`side.png`](../characters/squirrel/side.png), [`back.png`](../characters/squirrel/back.png)
 
 ## Capybara
 
