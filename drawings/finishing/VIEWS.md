@@ -61,7 +61,7 @@ Per view one line: ready / REDRAW + reason, what you repaired, what you are not 
 * Tools must save to a `.tmp.png` and rename: the fetch loop once took a file that was just being written for missing and fetched the raw one again.
 
 ## 9. Cloth at 3000 px (29 December, evening)
-* The enlarger spoils fine patterns: knitting becomes cracks, checks become round cobbles, twill becomes ridges, felt and jersey become smooth leather, sequins become cracked leather. Found on 20 characters that were already on main. So compare EVERY garment with the small picture before shipping: `work/orig_main.py NAME-VIEW:x,y,size ...` (up to 8 places, original on top).
+* The enlarger spoils fine patterns: knitting becomes cracks, checks become round cobbles, twill becomes ridges, felt and jersey become smooth leather, sequins become cracked leather. Found on 17 characters that were already on main. So compare EVERY garment with the small picture before shipping: `work/orig_main.py NAME-VIEW:x,y,size ...` (up to 8 places, original on top).
 * Repair of a new enlarged picture: `scripts/keep_cloth.py NAME-VIEW COLOUR .1 [boxes] [not:boxes] ["polygons"]`. Repair of a picture that is on main: `scripts/cloth_main.sh` with the same words (always starts from main's version, keeps places repaired by hand).
 * COLOUR: `H0-H1-S0-S1-V0-V1` (OpenCV numbers, several joined with `+`; measure them first), `check135` (dark or checked cloth beside white fur), `green`, `rust`. Skin or fur in the same colour range: draw polygons around the cloth (`work/fawn_dress.sh`).
 * `SHARP` .45 to .6 for plain cloth, .75 for checks, .9 for sequins. `GRAIN` .010 to .018.
