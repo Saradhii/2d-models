@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, fawn, peacock, turtle, chameleon, crocodile, lion, walrus. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, polar bear, koala, owl, tiger, fawn, peacock, turtle, chameleon, crocodile, mouse, lion, walrus. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -185,9 +185,9 @@ Without background: [`front.png`](../characters/crocodile/front.png), [`three_qu
 
 Has just found a clue: one eyebrow raised, a knowing crooked smile and sharp hazel eyes. Checked caramel-brown tweed coat with two big buttons, a matching detective's hat, enormous pink ears and a long pink tail.
 
-![mouse](mouse.jpg)
+![mouse](mouse-views.jpg)
 
-Without background: [`front.png`](../characters/mouse/front.png)
+Without background: [`front.png`](../characters/mouse/front.png), [`three_quarter.png`](../characters/mouse/three_quarter.png), [`side.png`](../characters/mouse/side.png), [`back.png`](../characters/mouse/back.png)
 
 ## Giraffe
 
