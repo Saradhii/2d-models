@@ -1,6 +1,6 @@
 # New characters
 
-New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, hedgehog, polar bear, penguin, raccoon, koala, owl, tiger, squirrel, capybara, goat, beaver, fawn, alpaca, frog, peacock, bat, turtle, chameleon, crocodile, mouse, giraffe, lion, elephant, walrus, axolotl. The others have the front view so far.
+New characters that join the first five. All four views (front, three-quarter, side, back) are ready for: red panda, hedgehog, polar bear, penguin, raccoon, otter, koala, owl, tiger, squirrel, capybara, goat, beaver, fawn, alpaca, frog, peacock, bat, turtle, chameleon, crocodile, mouse, giraffe, lion, elephant, walrus, axolotl. The others have the front view so far.
 The pictures without background are 3000 x 3000 pixels. The rules are in [`new-character/README.md`](../new-character/README.md).
 
 ![Everyone together](everyone.jpg)
@@ -49,9 +49,9 @@ Without background: [`front.png`](../characters/raccoon/front.png), [`three_quar
 
 Playful, with a big laughing smile. Coral-orange life vest with a black buckle, a striped T-shirt and white shorts.
 
-![otter](otter.jpg)
+![otter](otter-views.jpg)
 
-Without background: [`front.png`](../characters/otter/front.png)
+Without background: [`front.png`](../characters/otter/front.png), [`three_quarter.png`](../characters/otter/three_quarter.png), [`side.png`](../characters/otter/side.png), [`back.png`](../characters/otter/back.png)
 
 ## Koala
 
