@@ -9,7 +9,7 @@ Use the pictures in `reference/characters/`. They replace the ones in `models-pa
 | File | What it is for |
 |---|---|
 | `front.png` `side.png` `back.png` | Clean pictures with no background. All 1200 x 1200, same height, feet on the same line (y = 1140) |
-| `three_quarter.png` | The same character turned 45 degrees to the right, same height and feet line, 1200 x 1200 (not yet for: rabbit, fox) |
+| `three_quarter.png` | The same character turned 45 degrees to the right, same height and feet line, 1200 x 1200 (not yet for: fox) |
 | `large/` | Front, three-quarter, side and back at 3000 x 3000, for close-ups. Same pictures, enlarged. All measurements and `tools/compare.py` count in the 1200 x 1200 pictures |
 | `turnaround.jpg` | All three views next to each other with height lines |
 | `colours.png` / `colours.json` | The right colours, with the exact place each was read from |

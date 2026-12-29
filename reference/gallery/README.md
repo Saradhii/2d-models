@@ -233,6 +233,12 @@ Without background: [`front.png`](../characters/axolotl/front.png), [`three_quar
 
 The original characters, now also with a three-quarter view. The 1200 x 1200 pictures are the reference for the measurements; `large/` has the same views at 3000 x 3000.
 
+## Rabbit
+
+![rabbit](rabbit-views.jpg)
+
+Without background: [`front.png`](../characters/rabbit/front.png), [`three_quarter.png`](../characters/rabbit/three_quarter.png), [`side.png`](../characters/rabbit/side.png), [`back.png`](../characters/rabbit/back.png), [`large/`](../characters/rabbit/large)
+
 ## Dog
 
 ![dog](dog-views.jpg)
